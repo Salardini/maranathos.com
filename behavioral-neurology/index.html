@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Behavioral Neurology</title>
+<meta name="description" content="The core curriculum of the Behavioral Neurology and Neuropsychiatry Fellowship in 31 chapters, with a self-test, an objectives crosswalk and a curriculum map.">
+<link rel="canonical" href="https://maranathos.com/behavioral-neurology/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&amp;family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&amp;display=swap">
+<style>
+:root{
+  /* Behavioral Neurology, sister site to The Dementia Page: same type, layout and yellow accent; green in place of blue,
+     taken from the volume's own figures and chapter titles. A bookish serif (Literata) for headlines, a face drawn for
+     low-vision readers (Atkinson Hyperlegible Next) for text, 18px base.
+     Layout: left-aligned editorial pages; the front page is the volume's contents, each chapter a reading page with a section list. */
+  --ink:#17261D; --ink-2:#48584D; --paper:#FFFFFF; --mist:#F1F6F1; --line:#D5E0D7; --line-2:#E6EDE7;
+  --brand:#2E6B3A; --brand-deep:#1F4F29; --petal:#DCEBDD; --petal-2:#EEF5EE;
+  --yolk:#F5B82E; --yolk-soft:#FEF4D6;
+  --red:#B3261E; --red-soft:#FCEEEC;
+  --amber:#8A4B00; --amber-mid:#C77700; --amber-soft:#FDF1DD; --amber-line:#F3D9A9;
+  --display:"Literata",Georgia,"Times New Roman",serif;
+  --body:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,"Segoe UI",sans-serif;
+  --radius:.45rem;
+  --i-info:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 2a10 10 0 100 20 10 10 0 000-20zm-1.1 5h2.2v2.2h-2.2V7zm0 4h2.2v6h-2.2v-6z'/%3E%3C/svg%3E"); --i-caution:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill-rule='evenodd' d='M12 2a10 10 0 100 20 10 10 0 000-20zm-1.1 5h2.2v7h-2.2V7zm0 8.8h2.2V18h-2.2v-2.2z'/%3E%3C/svg%3E"); --i-check:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9.3 16.2 5 11.9l-1.9 1.9 6.2 6.2L21 8.3l-1.9-1.9z'/%3E%3C/svg%3E"); --i-cross:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.6 4.8 4.8 6.6 10.2 12l-5.4 5.4 1.8 1.8 5.4-5.4 5.4 5.4 1.8-1.8-5.4-5.4 5.4-5.4-1.8-1.8-5.4 5.4z'/%3E%3C/svg%3E");
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:112.5%;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 var(--body);font-optical-sizing:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a{color:var(--brand);text-decoration-thickness:.06em;text-underline-offset:.18em}
+a:hover{color:var(--brand-deep);text-decoration-thickness:.12em}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:.17rem solid var(--brand);outline-offset:.15rem;border-radius:.2rem}
+h1,h2,h3,h4{margin:0;text-wrap:balance}
+h1,h2{font-family:var(--display);font-weight:500;letter-spacing:-.012em}
+p{margin:0 0 1rem}
+[hidden]{display:none!important}
+[id]{scroll-margin-top:1rem}
+.wrap{max-width:74rem;margin:0 auto;padding:0 1.5rem}
+.skip{position:absolute;left:-999rem}
+.skip:focus{left:1rem;top:1rem;z-index:30;background:#fff;padding:.5rem .8rem}
+.label{font:700 .88rem/1.3 var(--body);color:var(--brand-deep);margin:0 0 .55rem}
+.btn{display:inline-block;font:700 .95rem/1.2 var(--body);padding:.62rem 1.05rem;border-radius:.4rem;border:.09rem solid var(--brand);background:#fff;color:var(--brand);cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--petal-2);color:var(--brand-deep);border-color:var(--brand-deep)}
+.btn.solid{background:var(--brand);color:#fff}
+.btn.solid:hover{background:var(--brand-deep);border-color:var(--brand-deep);color:#fff}
+.tag{display:inline-block;font:700 .76rem/1.2 var(--body);padding:.2rem .5rem;border-radius:.3rem;border:1px solid;vertical-align:.08em;white-space:nowrap}
+.tag.draft{background:var(--amber-soft);color:var(--amber);border-color:var(--amber-line)}
+.tag.prep{background:var(--mist);color:var(--ink-2);border-color:var(--line)}
+
+/* ---------- the family strip and header ---------- */
+.family{background:var(--ink);color:#fff;font-size:.82rem}
+.family .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.1rem 1.5rem;padding-top:.4rem;padding-bottom:.4rem}
+.family a{color:#fff;text-decoration:none}
+.family a:hover{text-decoration:underline}
+.family a:focus-visible{outline-color:var(--yolk)}
+.fam-home{font-weight:700}
+.family nav{display:flex;flex-wrap:wrap;gap:.1rem 1.4rem}
+.family nav a{opacity:.85}
+.family nav a[aria-current]{opacity:1;font-weight:700;box-shadow:0 .14rem 0 var(--yolk)}
+.site-head{background:var(--paper);border-bottom:1px solid var(--line)}
+.site-head .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.35rem 2rem;padding-top:.85rem;padding-bottom:.75rem}
+.site-title{display:inline-flex;align-items:center;gap:.6rem;font:600 1.42rem/1.2 var(--display);letter-spacing:-.012em;color:var(--ink);text-decoration:none}
+.site-title:hover{color:var(--ink)}
+.site-title:hover span{text-decoration:underline;text-decoration-thickness:.07em}
+.mark{width:1.3rem;height:1.5rem;flex:none}
+#sitenav{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+#sitenav a{color:var(--ink);font-weight:500;font-size:.95rem;text-decoration:none;padding:.4rem 0 .3rem;border-bottom:.17rem solid transparent}
+#sitenav a:hover{border-bottom-color:var(--petal)}
+#sitenav a[aria-current="page"]{border-bottom-color:var(--yolk)}
+#menu{display:none}
+
+/* ---------- page frame ---------- */
+.frame{display:grid;grid-template-columns:minmax(0,1fr) 18rem;gap:0 4rem}
+main{grid-column:1;grid-row:1;min-width:0;padding:2.4rem 0 4.5rem}
+main :where(h1,h2,h3,h4,p,ul,ol,dl,.box,.status){max-width:38rem}
+.rail{grid-column:2;grid-row:1;padding:2.7rem 0 3rem}
+.js section[data-view]:not(.on){display:none}
+body:not([data-view="chapter"]):not([data-view="objectives"]):not([data-view="curriculum-map"]) .frame{grid-template-columns:minmax(0,1fr)}
+body:not([data-view="chapter"]):not([data-view="objectives"]):not([data-view="curriculum-map"]) .rail{display:none}
+body[data-view="home"] main{padding:0}
+.card-h{font:700 .98rem/1.3 var(--body);margin:0 0 .8rem;color:var(--ink)}
+.toc{position:sticky;top:1rem;max-height:calc(100vh - 2rem);overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--line) transparent;border-top:.2rem solid var(--ink);padding-top:.9rem}
+.toc ol{list-style:none;margin:0;padding:0}
+.toc li a{display:block;padding:.28rem .6rem;font-size:.88rem;line-height:1.3;text-decoration:none;border-left:.2rem solid transparent;color:var(--ink)}
+.toc li a:hover{text-decoration:underline}
+.toc li a[aria-current]{border-left-color:var(--yolk);background:var(--mist);font-weight:700}
+.toc .all{margin:.6rem 0 0;padding-top:.6rem;border-top:1px solid var(--line);font-size:.9rem;font-weight:700}
+
+/* ---------- shared pieces ---------- */
+.pagebar{font-size:.88rem;color:var(--ink-2);margin:0 0 .5rem}
+main h1{font-size:clamp(2.05rem,1.5rem + 2vw,2.9rem);line-height:1.12;max-width:46rem}
+.intro{font-size:1.18rem;line-height:1.5;margin:.9rem 0 1.6rem}
+main h2{font-size:1.75rem;line-height:1.2;margin:0 0 1rem}
+main h3{font:700 1.16rem/1.35 var(--body);margin:1.7rem 0 .4rem}
+main h4{font:700 1rem/1.4 var(--body);color:var(--ink-2);margin:1.3rem 0 .3rem}
+.status{border-radius:var(--radius);padding:.7rem 1rem;font-size:.95rem;margin:1rem 0 0}
+.status.draft{background:var(--amber-soft);border:1px solid var(--amber-line);color:#5F3400}
+.status.prep{background:var(--mist);border:1px solid var(--line)}
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);margin:1.1rem 0 1.7rem;max-width:52rem}
+table{border-collapse:collapse;width:100%;font-size:.92rem;line-height:1.45;font-variant-numeric:tabular-nums}
+.tablewrap.wide table{min-width:44rem}
+th{background:var(--brand);color:#fff;font:700 .88rem/1.3 var(--body);text-align:left;padding:.6rem .8rem;vertical-align:bottom}
+td{padding:.6rem .8rem;border-top:1px solid var(--line-2);vertical-align:top}
+tbody tr:nth-child(even) td{background:#FAFCFA}
+td:first-child{font-weight:700}
+.disclaimer{border-left:.25rem solid var(--yolk);padding:.15rem 0 .15rem 1rem;margin:1.8rem 0 0;font-size:.95rem;color:var(--ink-2);max-width:46rem}
+.disclaimer p{margin:0;max-width:none}
+.disclaimer b{color:var(--ink)}
+.disclaimer a{white-space:nowrap}
+
+/* ---------- front page ---------- */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2.5rem 4.5rem;align-items:center;background:var(--mist);box-shadow:0 0 0 100vmax var(--mist);clip-path:inset(0 -100vmax);padding:clamp(2.6rem,5vw,4.4rem) 0 clamp(2.8rem,5vw,4.6rem)}
+.hero h1{font-size:clamp(2.5rem,1.4rem + 4.2vw,4.3rem);line-height:1.03;letter-spacing:-.022em;max-width:9.5em}
+.hero .intro{font-size:1.22rem;max-width:33rem;margin:1.3rem 0 1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin:0 0 1.5rem}
+.hero .pagebar{margin:0}
+.hero-book{display:flex;flex-direction:column;align-items:center;gap:1.6rem;padding:0 1.2rem 0 .4rem}
+.book-note{margin:0;max-width:15rem;text-align:center;font-size:.88rem;line-height:1.4;color:var(--ink-2)}
+.book{position:relative;display:flex;flex-direction:column;font-size:1rem;width:15.5em;aspect-ratio:3/4.15;padding:1.25em 1.25em 1.1em 1.8em;color:#fff;text-decoration:none;background:linear-gradient(90deg,rgba(255,255,255,.17) 0,rgba(255,255,255,0) 2.5%,rgba(0,0,0,.3) 5%,rgba(0,0,0,0) 8.5%),#1E4428;border-radius:.2em .45em .45em .2em;box-shadow:.3em .3em 0 -.06em #fff,.34em .34em 0 0 #C3D3C6,.58em .58em 0 -.06em #fff,.62em .62em 0 0 #C3D3C6,0 1.7em 2.2em -1em rgba(23,38,29,.55);transform:rotate(-2deg);transition:transform .2s ease}
+a.book:hover{color:#fff;transform:rotate(-.6deg) translateY(-.2em)}
+a.book:focus-visible{outline-offset:.5rem}
+.book-art{display:block;margin:0 0 1em}
+.book-art svg{display:block;width:100%;height:auto}
+.book-kicker{font:700 .72em/1.3 var(--body);color:#CFE5D2;margin-bottom:.5em}
+.book-title{font:500 1.42em/1.15 var(--display);letter-spacing:-.012em}
+.book-by{margin-top:auto;font:500 .76em/1.35 var(--body);color:#DCE8DE;border-top:1px solid rgba(255,255,255,.28);padding-top:.65em}
+.front{padding-top:3.6rem}
+.front > h2{font-size:1.8rem;margin:0 0 1rem}
+.part{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:.6rem 3.5rem;border-top:.2rem solid var(--ink);padding:1.2rem 0 2.6rem}
+.part-h{font:500 1.5rem/1.2 var(--display);letter-spacing:-.012em;max-width:none;margin:0}
+.part-h span{display:block;font:700 .88rem/1.4 var(--body);letter-spacing:0;color:var(--brand-deep);margin-bottom:.25rem}
+.chapters{list-style:none;margin:0;padding:0;max-width:none}
+.chapters li{display:grid;grid-template-columns:2.2rem minmax(0,1fr) auto;gap:0 .9rem;align-items:baseline;padding:.62rem 0;border-bottom:1px solid var(--line-2)}
+.chapters li:first-child{padding-top:.1rem}
+.ch-n{font:600 1.05rem/1.4 var(--display);color:var(--ink-2);font-variant-numeric:tabular-nums}
+.chapters a{font-weight:600;text-decoration:none}
+.chapters a:hover{text-decoration:underline}
+.ch-code{font-size:.82rem;color:var(--ink-2);white-space:nowrap}
+.ch-meta{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .6rem;justify-content:flex-end}
+.toc-note{font-size:.92rem;color:var(--ink-2);max-width:46rem;margin:0}
+.also{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem 3.5rem;margin:0;padding:1.2rem 0 0;border-top:.2rem solid var(--ink);max-width:none}
+.also h3{font:500 1.4rem/1.2 var(--display);letter-spacing:-.012em;margin:0 0 .4rem}
+.also h3 a{color:var(--ink);text-decoration:none}
+.also h3 a:hover{text-decoration:underline;text-decoration-thickness:.06em}
+.also p{color:var(--ink-2);font-size:.97rem;margin:0}
+.front-end{padding:3rem 0 3.4rem}
+
+/* ---------- chapter and document pages ---------- */
+.crumb{font-size:.88rem;font-weight:600;margin:0 0 1rem;color:var(--ink-2)}
+.chap-kicker{font:700 .95rem/1.3 var(--body);color:var(--brand-deep);margin:0 0 .35rem}
+.chap-head h1{margin:0 0 .7rem}
+h1[tabindex="-1"]:focus{outline:none}
+.chap-sub{font:italic 400 1.08rem/1.45 var(--display);color:var(--ink-2);margin:0 0 .8rem}
+.chap-source{font-size:.92rem;color:var(--ink-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:.6rem 0;margin:0}
+.chap-head{margin-bottom:2.2rem}
+.chap section,.doc section{margin-top:2.6rem}
+.chap section > h2,.doc section > h2{margin-bottom:.9rem}
+.chap ul,.chap ol,.doc ul,.doc ol{padding-left:1.35rem;margin:0 0 1rem}
+.chap li,.doc li{margin:.35rem 0}
+.chap section.objectives,.chap section.keypoints{background:var(--mist);border-radius:var(--radius);padding:1.2rem 1.4rem 1.1rem;max-width:42rem}
+.chap section.objectives > h2,.chap section.keypoints > h2,.chap section.case > h2{font:700 1.02rem/1.3 var(--body);letter-spacing:0;color:var(--brand-deep);margin-bottom:.6rem}
+.chap section.objectives ol,.chap section.keypoints ul,.chap section.keypoints ol{margin-bottom:.2rem}
+.chap section.case{border-left:.28rem solid var(--yolk);padding:.2rem 0 .1rem 1.3rem;max-width:41rem}
+.chap section.case p:last-child{margin-bottom:.2rem}
+.chap section.references{border-top:.2rem solid var(--ink);padding-top:1.2rem}
+.chap section.references > h2{font-size:1.35rem}
+.refs{font-size:.88rem;line-height:1.5;color:var(--ink-2);max-width:44rem}
+.refs li{margin:.3rem 0;overflow-wrap:anywhere}
+.box{background:var(--petal-2);border-left:.28rem solid var(--brand);border-radius:0 var(--radius) var(--radius) 0;padding:.95rem 1.25rem;margin:1.5rem 0}
+.box p{margin:0 0 .6rem;max-width:none}
+.box p:last-child{margin-bottom:0}
+.box.warn{background:var(--amber-soft);border-left-color:var(--amber-mid)}
+.fig{margin:1.8rem 0;max-width:48rem}
+.fig img{display:block;max-width:100%;height:auto;margin:0 auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.fig figcaption{font-size:.9rem;color:var(--ink-2);margin-top:.6rem;max-width:42rem}
+.loading{color:var(--ink-2);padding:2rem 0}
+.after-chap{margin-top:3rem;background:var(--mist);border-radius:var(--radius);padding:1.1rem 1.35rem 1.2rem;max-width:44rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.8rem 1.5rem}
+.after-chap p{margin:0;font-weight:600}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 2rem;border-top:.2rem solid var(--ink);margin-top:2.2rem;padding-top:1rem;max-width:44rem}
+.pager a{font:600 1.05rem/1.3 var(--display);text-decoration:none;max-width:20rem}
+.pager a:hover{text-decoration:underline}
+.pager span{display:block;font:700 .8rem/1.5 var(--body);color:var(--ink-2)}
+.pager .next{margin-left:auto;text-align:right}
+.doc td:first-child{font-weight:400}
+.doc table.c2 th,.doc table.c2 td{width:50%}
+#curriculum-map td:first-child{font-weight:700}
+
+/* ---------- self-test ---------- */
+.quiz-bar{display:flex;flex-wrap:wrap;align-items:end;gap:.8rem 1.5rem;background:var(--mist);border-radius:var(--radius);padding:1rem 1.2rem;margin:1.6rem 0 0;max-width:46rem}
+.quiz-bar label{display:block;font-weight:700;font-size:.85rem;flex:1 1 16rem}
+.quiz-bar select{display:block;width:100%;margin-top:.25rem;font:400 .95rem/1.3 var(--body);color:var(--ink);background:#fff;border:1px solid #7C8C80;border-radius:.4rem;padding:.55rem .65rem}
+#quiz-score{margin:0;font-weight:600;font-size:.95rem;flex:1 1 12rem}
+.quiz{list-style:none;margin:0;padding:0;max-width:46rem}
+.quiz-ch{font:500 1.35rem/1.25 var(--display);margin:2.6rem 0 0;padding-top:1rem;border-top:.2rem solid var(--ink);max-width:46rem}
+.q{padding:1.5rem 0 1.6rem;border-bottom:1px solid var(--line);margin:0}
+.q-meta{font-size:.85rem;color:var(--ink-2);margin:0 0 .4rem;max-width:none}
+.q-stem{font-size:1.05rem;font-weight:600;margin:0 0 .9rem;max-width:none}
+.q-opts{display:grid;gap:.5rem}
+.q-opt{display:grid;grid-template-columns:1.9rem minmax(0,1fr);gap:.7rem;align-items:start;text-align:left;font:400 1rem/1.45 var(--body);color:var(--ink);background:#fff;border:1px solid #9AAB9E;border-radius:.45rem;padding:.6rem .8rem;cursor:pointer}
+.q-opt:hover:not(:disabled){background:var(--petal-2);border-color:var(--brand)}
+.q-letter{display:grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--mist);font-weight:700;font-size:.85rem;color:var(--ink-2)}
+.q-opt:disabled{cursor:default;color:var(--ink)}
+.q-opt.right{background:#E7F4EC;border-color:var(--brand);box-shadow:inset 0 0 0 1px var(--brand)}
+.q-opt.right .q-letter{background:var(--brand);color:#fff}
+.q-opt.wrong{background:var(--red-soft);border-color:var(--red)}
+.q-opt.wrong .q-letter{background:var(--red);color:#fff}
+.q-fb{margin:.9rem 0 0;padding:.1rem 0 .1rem 1rem;border-left:.22rem solid var(--yolk);max-width:none}
+.q-fb b{display:block}
+
+/* ---------- search ---------- */
+.searchbox{max-width:40rem;margin:1.4rem 0 0}
+.searchbox label{display:block;font-weight:700;font-size:.9rem;margin-bottom:.3rem}
+.qrow{display:flex;gap:.5rem}
+#sq{flex:1;min-width:0;font:400 1rem/1.3 var(--body);color:var(--ink);background:#fff;border:1px solid #7C8C80;border-radius:.4rem;padding:.6rem .75rem}
+#search-status{margin:1.2rem 0 0;color:var(--ink-2)}
+.results{list-style:none;margin:0;padding:0;max-width:46rem}
+.res-ch{font:500 1.3rem/1.25 var(--display);margin:2.2rem 0 0;padding-top:.9rem;border-top:.2rem solid var(--ink);max-width:46rem}
+.res-ch a{color:var(--ink);text-decoration:none}
+.res-ch a:hover{text-decoration:underline}
+.res-ch small{font:400 .85rem/1.3 var(--body);color:var(--ink-2);margin-left:.5rem}
+.results li{padding:.75rem 0;border-bottom:1px solid var(--line-2);margin:0}
+.results a{font-weight:700;text-decoration:none}
+.results a:hover{text-decoration:underline}
+.results p{margin:.15rem 0 0;font-size:.95rem;color:var(--ink-2);max-width:none}
+mark{background:var(--yolk-soft);color:var(--ink);padding:0 .1em;border-radius:.15em}
+
+/* ---------- about ---------- */
+#about section{margin-top:2.8rem}
+#disclaimer ul{margin:0;padding-left:1.2rem}
+#disclaimer li{margin-bottom:.65rem}
+
+/* ---------- footer ---------- */
+.site-foot{background:var(--ink);color:#fff}
+.site-foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.3rem 3rem;align-items:end;padding-top:2.5rem;padding-bottom:2.2rem}
+.foot-name{font:600 1.5rem/1.2 var(--display);letter-spacing:-.012em;margin:0 0 .3rem}
+.site-foot p{margin:0;max-width:42rem;color:#D9E3DB}
+.site-foot .btn{background:transparent;border-color:#fff;color:#fff}
+.site-foot .btn:hover{background:rgba(255,255,255,.14);color:#fff}
+.site-foot a:focus-visible{outline-color:var(--yolk)}
+.site-foot .foot-note{grid-column:1/-1;max-width:none;border-top:1px solid rgba(255,255,255,.22);padding-top:1.1rem;font-size:.9rem}
+.foot-note b{color:#fff}
+.foot-note span{display:block;max-width:56rem}
+.foot-note a{color:#fff;font-weight:700;white-space:nowrap}
+.foot-note a:hover{color:#fff}
+
+/* ---------- narrower screens ---------- */
+@media (max-width:62rem){
+  .frame{display:flex;flex-direction:column;align-items:stretch}
+  .rail{display:none}
+  #menu{display:block}
+  #sitenav{display:none;width:100%;flex-direction:column;gap:0;padding:.3rem 0 .2rem}
+  #sitenav.open{display:flex}
+  #sitenav a{padding:.55rem 0;font-size:1rem;border-bottom:1px solid var(--line-2)}
+  #sitenav a[aria-current="page"]{border-bottom-color:var(--line-2);font-weight:700;box-shadow:inset .25rem 0 0 var(--yolk);padding-left:.8rem}
+  main{padding-top:1.6rem}
+  .hero{gap:2rem 2.5rem}
+  .hero-book{padding:0 .8rem 0 .2rem}
+  .hero-book .book{font-size:.85rem}
+  .book-note{max-width:13rem}
+  .part{grid-template-columns:minmax(0,1fr)}
+  .also{grid-template-columns:minmax(0,1fr)}
+  .toc-inline{display:block}
+}
+@media (max-width:46rem){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .hero-book{align-items:flex-start;flex-direction:row;gap:2rem;padding:0 0 .8rem .4rem}
+  .book-note{text-align:left;align-self:center}
+}
+@media (max-width:40rem){
+  .wrap{padding:0 1.15rem}
+  .site-head .wrap{gap:.35rem .8rem}
+  .site-title{font-size:1.08rem;gap:.45rem}
+  .mark{width:1.1rem;height:1.27rem}
+  #menu{padding:.45rem .8rem}
+  .hero-book{flex-direction:column;align-items:flex-start;gap:1.5rem}
+  .site-foot .wrap{grid-template-columns:minmax(0,1fr)}
+  .chapters li{grid-template-columns:1.9rem minmax(0,1fr)}
+  .ch-meta{grid-column:2;justify-content:flex-start}
+  th,td{padding:.45rem .55rem}
+  table{font-size:.86rem}
+  .pager .next{margin-left:0;text-align:left}
+  .chap section.objectives,.chap section.keypoints{padding:1rem 1rem .9rem}
+}
+.toc-inline{display:none;margin:0 0 2rem;border:1px solid var(--line);border-radius:var(--radius);max-width:42rem}
+.toc-inline summary{font-weight:700;padding:.7rem 1rem;cursor:pointer}
+.toc-inline ol{list-style:none;margin:0;padding:0 1rem .8rem}
+.toc-inline li{margin:0;padding:.3rem 0;border-top:1px solid var(--line-2)}
+.toc-inline a{text-decoration:none;font-size:.95rem}
+@media print{
+  html{font-size:11pt}
+  .family,#sitenav,#menu,.rail,.skip,.site-foot .btn,.hero-actions,.crumb,.pager,.after-chap,.toc-inline,.quiz-bar{display:none!important}
+  .frame{display:block}
+  main :where(h1,h2,h3,h4,p,ul,ol,dl,.box,.status),.tablewrap,.fig,.refs{max-width:none}
+  .hero{box-shadow:none;clip-path:none}
+  .tablewrap{overflow:visible;border:0}
+  .tablewrap.wide table{min-width:0}
+  th{background:#fff;color:#000;border-bottom:2px solid #000}
+  th,td{border:1px solid #999;padding:.3rem .45rem;font-size:9pt}
+  .box,.fig,tr{break-inside:avoid}
+}
+</style>
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body data-view="home">
+<a class="skip" href="#main">Skip to the page content</a>
+<div class="family"><div class="wrap"><a class="fam-home" href="../">Arash Salardini</a><nav aria-label="Sites by Arash Salardini"><a href="../dementia/">The Dementia Page</a><a href="#home" aria-current="true">Behavioral Neurology</a></nav></div></div>
+<header class="site-head">
+  <div class="wrap">
+    <a class="site-title" href="#home"><svg class="mark" viewBox="0 0 26 30" aria-hidden="true" focusable="false"><path d="M3 1.5h12.5L24 10v17a1.5 1.5 0 0 1-1.5 1.5h-19A1.5 1.5 0 0 1 2 27V3a1.5 1.5 0 0 1 1-1.5z" fill="#1E4428"/><path d="M15.5 1.5V8.5A1.5 1.5 0 0 0 17 10h7z" fill="#F5B82E"/><path d="M7 15h12M7 19.5h12M7 24h7" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/></svg><span>Behavioral Neurology</span></a>
+    <button type="button" class="btn" id="menu" aria-expanded="false" aria-controls="sitenav">Menu</button>
+    <nav id="sitenav" aria-label="Sections of this site">
+      <a href="#home" data-nav="home">Contents</a>
+      <a href="#self-test" data-nav="self-test">Self-test</a>
+      <a href="#objectives" data-nav="objectives">Objectives</a>
+      <a href="#curriculum-map" data-nav="curriculum-map">Curriculum map</a>
+      <a href="#search" data-nav="search">Search</a>
+      <a href="#about" data-nav="about">About</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap frame">
+<aside class="rail" id="rail"></aside>
+<main id="main">
+
+<!-- ============================== FRONT PAGE: THE CONTENTS ============================== -->
+<section data-view="home" id="home" class="on">
+  <div class="hero">
+    <div>
+      <h1>Behavioral Neurology</h1>
+      <p class="intro">The core curriculum of the Behavioral Neurology and Neuropsychiatry Fellowship, UT Health San Antonio, in chapters keyed to syllabus section 5.2.</p>
+      <p class="hero-actions"><a class="btn solid" href="#contents">Browse the chapters</a><a class="btn" href="#self-test">Test yourself</a></p>
+      <p class="pagebar">31 chapters, 93 self-test questions</p>
+    </div>
+    <div class="hero-book">
+      <a class="book" href="#contents" aria-label="Didactics from the BNNP, the fellowship core curriculum: browse the chapters"><span class="book-art"><svg viewBox="0 0 228 70" aria-hidden="true" focusable="false"><g stroke="#7FB58A" stroke-width="1.3" opacity=".8"><path d="M22 22L44 12"/><path d="M22 22L54 38"/><path d="M22 22L30 52"/><path d="M22 22L10 42"/><path d="M44 12L54 38"/><path d="M54 38L30 52"/><path d="M30 52L10 42"/><path d="M104 30L128 16"/><path d="M104 30L142 42"/><path d="M104 30L118 58"/><path d="M104 30L96 54"/><path d="M128 16L142 42"/><path d="M142 42L118 58"/><path d="M118 58L96 54"/><path d="M190 18L216 30"/><path d="M190 18L184 48"/><path d="M216 30L208 56"/><path d="M208 56L184 48"/><path d="M190 18L208 56"/><path d="M54 38L96 54"/><path d="M142 42L184 48"/></g><circle cx="22" cy="22" r="5.2" fill="#A9D6B1"/><circle cx="44" cy="12" r="3.8" fill="#A9D6B1"/><circle cx="54" cy="38" r="3.8" fill="#A9D6B1"/><circle cx="30" cy="52" r="3.8" fill="#A9D6B1"/><circle cx="10" cy="42" r="3.8" fill="#A9D6B1"/><circle cx="104" cy="30" r="5.2" fill="#F5B82E"/><circle cx="128" cy="16" r="3.8" fill="#A9D6B1"/><circle cx="142" cy="42" r="3.8" fill="#A9D6B1"/><circle cx="118" cy="58" r="3.8" fill="#A9D6B1"/><circle cx="96" cy="54" r="3.8" fill="#A9D6B1"/><circle cx="190" cy="18" r="5.2" fill="#A9D6B1"/><circle cx="216" cy="30" r="3.8" fill="#A9D6B1"/><circle cx="208" cy="56" r="3.8" fill="#A9D6B1"/><circle cx="184" cy="48" r="3.8" fill="#A9D6B1"/></svg></span><span class="book-kicker">Fellowship core curriculum</span><span class="book-title">Didactics from the BNNP</span><span class="book-by">Behavioral Neurology and Neuropsychiatry Fellowship</span></a>
+      <p class="book-note">31 chapters in four parts, with learning objectives, cases, key points and references.</p>
+    </div>
+  </div>
+
+  <section class="front" id="contents" aria-labelledby="contents-h">
+    <h2 id="contents-h">Contents</h2>
+<section class="part" id="part-1" aria-labelledby="part-1-h">
+<h3 class="part-h" id="part-1-h"><span>Part I</span>Foundational Concepts</h3>
+<ol class="chapters">
+<li><span class="ch-n">1</span><span><a href="#ch-1">Introduction to Neurobehavioral Assessment</a></span><span class="ch-meta"><span class="tag draft">Draft</span><span class="ch-code">5.2.1(a)</span></span></li>
+<li><span class="ch-n">2</span><span><a href="#ch-2">Overview of Dementias as Clinicopathological Entities</a></span><span class="ch-meta"><span class="ch-code">5.2.1(b)</span></span></li>
+<li><span class="ch-n">3</span><span><a href="#ch-3">Neuropsychological Testing in Cognitive Disorders</a></span><span class="ch-meta"><span class="tag draft">Draft</span><span class="ch-code">5.2.1(c)</span></span></li>
+<li><span class="ch-n">4</span><span><a href="#ch-4">Biomarkers in Behavioral Neurology</a></span><span class="ch-meta"><span class="ch-code">5.2.1(d)</span></span></li>
+<li><span class="ch-n">5</span><span><a href="#ch-5">Geriatric Assessment</a></span><span class="ch-meta"><span class="ch-code">5.2.1(f)</span></span></li>
+<li><span class="ch-n">6</span><span><a href="#ch-6">Assessment of Daily Function and Neuropsychiatric Symptoms</a></span><span class="ch-meta"><span class="ch-code">5.2.1(g)</span></span></li>
+</ol>
+</section>
+<section class="part" id="part-2" aria-labelledby="part-2-h">
+<h3 class="part-h" id="part-2-h"><span>Part II</span>Specific Conditions and Syndromes</h3>
+<ol class="chapters">
+<li><span class="ch-n">7</span><span><a href="#ch-7">Alzheimer Disease and Related Disorders</a></span><span class="ch-meta"><span class="ch-code">5.2.2(a)</span></span></li>
+<li><span class="ch-n">8</span><span><a href="#ch-8">Mild Cognitive Impairment</a></span><span class="ch-meta"><span class="ch-code">5.2.2(b)</span></span></li>
+<li><span class="ch-n">9</span><span><a href="#ch-9">Memory Systems and Amnestic Disorders</a></span><span class="ch-meta"><span class="ch-code">5.2.2(c)</span></span></li>
+<li><span class="ch-n">10</span><span><a href="#ch-10">Parietal Lobe Function and Posterior Cortical Atrophy</a></span><span class="ch-meta"><span class="ch-code">5.2.2(d)</span></span></li>
+<li><span class="ch-n">11</span><span><a href="#ch-11">Language Systems, the Aphasias, and Primary Progressive Aphasia</a></span><span class="ch-meta"><span class="ch-code">5.2.2(e)</span></span></li>
+<li><span class="ch-n">12</span><span><a href="#ch-12">Frontotemporal Dementias</a></span><span class="ch-meta"><span class="ch-code">5.2.2(f)</span></span></li>
+<li><span class="ch-n">13</span><span><a href="#ch-13">Attention and Executive Systems</a></span><span class="ch-meta"><span class="ch-code">5.2.2(g)</span></span></li>
+<li><span class="ch-n">14</span><span><a href="#ch-14">Delirium and Encephalopathies</a></span><span class="ch-meta"><span class="ch-code">5.2.2(h)</span></span></li>
+<li><span class="ch-n">15</span><span><a href="#ch-15">The Rare Tauopathies and the Synucleinopathies</a></span><span class="ch-meta"><span class="ch-code">5.2.2(i),(j)</span></span></li>
+<li><span class="ch-n">16</span><span><a href="#ch-16">The Basal Ganglia and Cognition</a></span><span class="ch-meta"><span class="ch-code">5.2.2(k)</span></span></li>
+<li><span class="ch-n">17</span><span><a href="#ch-17">Vascular Cognitive Impairment and the Subcortical Dementias</a></span><span class="ch-meta"><span class="ch-code">5.2.2(l),(m)</span></span></li>
+</ol>
+</section>
+<section class="part" id="part-3" aria-labelledby="part-3-h">
+<h3 class="part-h" id="part-3-h"><span>Part III</span>Syndromes Across Neurology and Psychiatry</h3>
+<ol class="chapters">
+<li><span class="ch-n">18</span><span><a href="#ch-18">The Classic Focal Neurocognitive Syndromes</a></span><span class="ch-meta"><span class="ch-code">5.2.3</span></span></li>
+<li><span class="ch-n">19</span><span><a href="#ch-19">Traumatic Brain Injury and Chronic Traumatic Encephalopathy</a></span><span class="ch-meta"><span class="ch-code">5.2.4</span></span></li>
+<li><span class="ch-n">20</span><span><a href="#ch-20">Altered States of Consciousness</a></span><span class="ch-meta"><span class="ch-code">5.2.5</span></span></li>
+<li><span class="ch-n">21</span><span><a href="#ch-21">Rapidly Progressive Dementias and Autoimmune Encephalitis</a></span><span class="ch-meta"><span class="ch-code">5.2.6</span></span></li>
+<li><span class="ch-n">22</span><span><a href="#ch-22">Psychosis, Hallucinations, and Delusions</a></span><span class="ch-meta"><span class="ch-code">5.2.7</span></span></li>
+<li><span class="ch-n">23</span><span><a href="#ch-23">Mood Disorders in the Elderly</a></span><span class="ch-meta"><span class="ch-code">5.2.8</span></span></li>
+<li><span class="ch-n">24</span><span><a href="#ch-24">Cognition in General Neurology</a></span><span class="ch-meta"><span class="tag draft">Draft</span><span class="ch-code">5.2.9</span></span></li>
+<li><span class="ch-n">25</span><span><a href="#ch-25">Intellectual Disability and Autism in Adults</a></span><span class="ch-meta"><span class="ch-code">5.2.10</span></span></li>
+</ol>
+</section>
+<section class="part" id="part-4" aria-labelledby="part-4-h">
+<h3 class="part-h" id="part-4-h"><span>Part IV</span>Therapeutics and Mechanisms</h3>
+<ol class="chapters">
+<li><span class="ch-n">26</span><span><a href="#ch-26">Therapies and Neuromodulation</a></span><span class="ch-meta"><span class="tag draft">Draft</span><span class="ch-code">5.2.12(a)</span></span></li>
+<li><span class="ch-n">27</span><span><a href="#ch-27">Neurochemistry of Cognition and Behavior</a></span><span class="ch-meta"><span class="ch-code">5.2.12(b)</span></span></li>
+<li><span class="ch-n">28</span><span><a href="#ch-28">Approaches to Neuropsychiatric Symptoms</a></span><span class="ch-meta"><span class="tag draft">Draft</span><span class="ch-code">5.2.12(c)</span></span></li>
+<li><span class="ch-n">29</span><span><a href="#ch-29">Neuropsychology and Mechanisms of Aging</a></span><span class="ch-meta"><span class="tag draft">Draft</span><span class="ch-code">5.2.12(d)</span></span></li>
+<li><span class="ch-n">30</span><span><a href="#ch-30">Common Pathways in Neurodegeneration</a></span><span class="ch-meta"><span class="ch-code">5.2.12(e)</span></span></li>
+<li><span class="ch-n">31</span><span><a href="#ch-31">Clinical Trials in Dementia Therapeutics</a></span><span class="ch-meta"><span class="tag draft">Draft</span><span class="ch-code">5.2.12(f)</span></span></li>
+</ol>
+</section>
+    <p class="toc-note">5.2.11 Movement Disorders with Behavioral Components is covered, as the syllabus specifies, within Chapters 15 and 16.</p>
+  </section>
+
+  <section class="front" aria-labelledby="also-h">
+    <h2 id="also-h">With the chapters</h2>
+    <ul class="also">
+      <li><h3><a href="#self-test">Self-test</a></h3><p>93 multiple-choice questions, three per chapter, each keyed to a chapter learning objective. The answer and a one-line explanation appear when you choose.</p></li>
+      <li><h3><a href="#objectives">Objectives crosswalk</a></h3><p>Each syllabus item's original objectives set against the measurable objectives of the chapter that serves it.</p></li>
+      <li><h3><a href="#curriculum-map">Curriculum map</a></h3><p>The working document that pairs each syllabus item with its source material and its drafting status.</p></li>
+    </ul>
+  </section>
+
+  <div class="front-end">
+    <div class="disclaimer"><p><b>For education only.</b> This is teaching material for fellows, residents and clinicians. It is not medical advice for patients and not a substitute for clinical judgment. <a href="#disclaimer">Read the full disclaimer</a></p></div>
+  </div>
+</section>
+
+<!-- ============================== A CHAPTER (loaded from ch/NN.html) ============================== -->
+<section data-view="chapter" id="chapter">
+  <div id="chapter-body"></div>
+  <nav class="pager" id="pager" aria-label="Previous and next chapter"></nav>
+</section>
+
+<!-- ============================== SELF-TEST (loaded from data/questions.json) ============================== -->
+<section data-view="self-test" id="self-test">
+  <h1>Self-test</h1>
+  <p class="intro">93 multiple-choice questions, three per chapter, each keyed to a chapter learning objective. Choose an answer to see whether it is right and why.</p>
+  <p class="status draft"><strong>Draft.</strong> Composed for the author's revision; items are written at the level of the fellowship's in-training examination.</p>
+  <div class="quiz-bar">
+    <label for="quiz-ch">Chapter
+      <select id="quiz-ch"><option value="all">All chapters (93 questions)</option>
+<option value="1">Chapter 1. Introduction to Neurobehavioral Assessment</option>
+<option value="2">Chapter 2. Overview of Dementias as Clinicopathological Entities</option>
+<option value="3">Chapter 3. Neuropsychological Testing in Cognitive Disorders</option>
+<option value="4">Chapter 4. Biomarkers in Behavioral Neurology</option>
+<option value="5">Chapter 5. Geriatric Assessment</option>
+<option value="6">Chapter 6. Assessment of Daily Function and Neuropsychiatric Symptoms</option>
+<option value="7">Chapter 7. Alzheimer Disease and Related Disorders</option>
+<option value="8">Chapter 8. Mild Cognitive Impairment</option>
+<option value="9">Chapter 9. Memory Systems and Amnestic Disorders</option>
+<option value="10">Chapter 10. Parietal Lobe Function and Posterior Cortical Atrophy</option>
+<option value="11">Chapter 11. Language Systems, the Aphasias, and Primary Progressive Aphasia</option>
+<option value="12">Chapter 12. Frontotemporal Dementias</option>
+<option value="13">Chapter 13. Attention and Executive Systems</option>
+<option value="14">Chapter 14. Delirium and Encephalopathies</option>
+<option value="15">Chapter 15. The Rare Tauopathies and the Synucleinopathies</option>
+<option value="16">Chapter 16. The Basal Ganglia and Cognition</option>
+<option value="17">Chapter 17. Vascular Cognitive Impairment and the Subcortical Dementias</option>
+<option value="18">Chapter 18. The Classic Focal Neurocognitive Syndromes</option>
+<option value="19">Chapter 19. Traumatic Brain Injury and Chronic Traumatic Encephalopathy</option>
+<option value="20">Chapter 20. Altered States of Consciousness</option>
+<option value="21">Chapter 21. Rapidly Progressive Dementias and Autoimmune Encephalitis</option>
+<option value="22">Chapter 22. Psychosis, Hallucinations, and Delusions</option>
+<option value="23">Chapter 23. Mood Disorders in the Elderly</option>
+<option value="24">Chapter 24. Cognition in General Neurology</option>
+<option value="25">Chapter 25. Intellectual Disability and Autism in Adults</option>
+<option value="26">Chapter 26. Therapies and Neuromodulation</option>
+<option value="27">Chapter 27. Neurochemistry of Cognition and Behavior</option>
+<option value="28">Chapter 28. Approaches to Neuropsychiatric Symptoms</option>
+<option value="29">Chapter 29. Neuropsychology and Mechanisms of Aging</option>
+<option value="30">Chapter 30. Common Pathways in Neurodegeneration</option>
+<option value="31">Chapter 31. Clinical Trials in Dementia Therapeutics</option>
+      </select>
+    </label>
+    <p id="quiz-score" aria-live="polite"></p>
+    <button type="button" class="btn" id="quiz-reset">Start over</button>
+  </div>
+  <div id="quiz-list"><p class="loading">Loading the questions…</p></div>
+</section>
+
+<!-- ============================== OBJECTIVES CROSSWALK (loaded from extra/crosswalk.html) ============================== -->
+<section data-view="objectives" id="objectives">
+  <div id="objectives-body"></div>
+</section>
+
+<!-- ============================== CURRICULUM MAP (loaded from extra/map.html) ============================== -->
+<section data-view="curriculum-map" id="curriculum-map">
+  <div id="curriculum-map-body"></div>
+</section>
+
+<!-- ============================== SEARCH ============================== -->
+<section data-view="search" id="search">
+  <h1>Search the chapters</h1>
+  <p class="intro">Look for a word or phrase in every chapter: a drug, a test, a syndrome, an author.</p>
+  <form class="searchbox" id="search-form" role="search">
+    <label for="sq">Word or phrase</label>
+    <div class="qrow"><input id="sq" type="search" autocomplete="off" spellcheck="false" placeholder="logopenic, DaTscan, apathy"><button type="submit" class="btn solid">Search</button></div>
+  </form>
+  <p id="search-status" aria-live="polite"></p>
+  <div id="search-results"></div>
+</section>
+
+<!-- ============================== ABOUT ============================== -->
+<section data-view="about" id="about">
+  <h1>About this site</h1>
+  <p class="intro">Didactics from the BNNP: the core curriculum of the Behavioral Neurology and Neuropsychiatry Fellowship, UT Health San Antonio, in chapters keyed to syllabus section 5.2.</p>
+  <section aria-labelledby="about-vol-h">
+    <h2 id="about-vol-h">The volume</h2>
+    <p>Composed 14 to 17 September 2026 from the fellowship's lecture decks, the author's chapters, and the Hospital Neurology 2nd edition chapters; chapters marked "composed for the author's revision" await his voice.</p>
+    <p>Most chapters follow one plan: learning objectives, an illustrative case, numbered sections, a return to the case, key points, and references.</p>
+  </section>
+  <section aria-labelledby="about-status-h">
+    <h2 id="about-status-h">Drafts</h2>
+    <p>Chapters 1, 3, 24, 26, 28, 29 and 31 and the question bank carry a <span class="tag draft">Draft</span> label: they were composed for the author’s revision and have not yet been revised by him.</p>
+  </section>
+  <section id="disclaimer" aria-labelledby="disclaimer-h">
+    <h2 id="disclaimer-h">Disclaimer</h2>
+    <p>This site is for education only.</p>
+    <ul>
+      <li><b>Written for trainees and clinicians.</b> It is teaching material for fellows, residents and clinicians. It is not medical advice for patients, and it is not a substitute for clinical judgment, supervision, current guidelines or prescribing information.</li>
+      <li><b>It may be out of date or wrong.</b> Some chapters are drafts, and any of them may be incomplete, out of date or mistaken. Check doses, criteria and recommendations against primary sources before acting on them.</li>
+      <li><b>No doctor-patient relationship.</b> Reading this site does not make anyone a patient of the author, and he cannot advise on an individual case through it.</li>
+      <li><b>The author’s own views.</b> What is written here reflects the views of the author alone. It is not the opinion of the University of Texas, and it does not speak for any other employer, hospital, university or organization.</li>
+    </ul>
+  </section>
+</section>
+
+</main>
+</div>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div>
+      <p class="foot-name">Behavioral Neurology</p>
+      <p>The core curriculum of the Behavioral Neurology and Neuropsychiatry Fellowship, in chapters.</p>
+    </div>
+    <a class="btn" href="#home">Back to the contents</a>
+    <p class="foot-note"><span><b>For education only.</b> Teaching material for fellows, residents and clinicians. It is not medical advice for patients and not a substitute for clinical judgment. It may be out of date or contain errors. The views are the author’s own. They are not the opinion of the University of Texas or of any other employer or institution. <a href="#disclaimer">Read the full disclaimer</a></span></p>
+  </div>
+</footer>
+
+<script type="application/json" id="manifest">{"chapters": [{"n": 1, "title": "Introduction to Neurobehavioral Assessment", "status": "draft", "part": "I", "sections": [{"id": "c1-s1", "title": "Learning objectives"}, {"id": "c1-s2", "title": "Illustrative case"}, {"id": "c1-s3", "title": "1. What the assessment is for"}, {"id": "c1-s4", "title": "2. Cognitive domains as working categories"}, {"id": "c1-s5", "title": "3. The history"}, {"id": "c1-s6", "title": "4. The examination"}, {"id": "c1-s7", "title": "5. The MMSE and the MoCA"}, {"id": "c1-s8", "title": "6. The neurological examination"}, {"id": "c1-s9", "title": "7. From findings to formulation"}, {"id": "c1-s10", "title": "Return to the case"}, {"id": "c1-s11", "title": "Key points"}, {"id": "c1-s12", "title": "References"}]}, {"n": 2, "title": "Overview of Dementias as Clinicopathological Entities", "status": "ready", "part": "I", "sections": [{"id": "c2-s1", "title": "Learning objectives"}, {"id": "c2-s2", "title": "1. Why a clinicopathological framework"}, {"id": "c2-s3", "title": "2. Definitions and staging"}, {"id": "c2-s4", "title": "3. The major proteinopathies and their lesions"}, {"id": "c2-s5", "title": "4. The major clinical syndromes and their pathologies"}, {"id": "c2-s6", "title": "5. Pattern recognition: syndrome, pathology, imaging"}, {"id": "c2-s7", "title": "6. Risk factors and modifiable contributors"}, {"id": "c2-s8", "title": "7. Writing the formulation"}, {"id": "c2-s9", "title": "Key points"}, {"id": "c2-s10", "title": "References"}]}, {"n": 3, "title": "Neuropsychological Testing in Cognitive Disorders", "status": "draft", "part": "I", "sections": [{"id": "c3-s1", "title": "Learning objectives"}, {"id": "c3-s2", "title": "Illustrative case"}, {"id": "c3-s3", "title": "1. What neuropsychological assessment is and what it adds"}, {"id": "c3-s4", "title": "2. Principles of measurement"}, {"id": "c3-s5", "title": "3. Test selection"}, {"id": "c3-s6", "title": "4. Administration and the conditions of testing"}, {"id": "c3-s7", "title": "5. Performance and symptom validity"}, {"id": "c3-s8", "title": "6. Indications and referral"}, {"id": "c3-s9", "title": "7. Reading the report"}, {"id": "c3-s10", "title": "8. Special circumstances"}, {"id": "c3-s11", "title": "Return to the case"}, {"id": "c3-s12", "title": "Key points"}, {"id": "c3-s13", "title": "References"}]}, {"n": 4, "title": "Biomarkers in Behavioral Neurology", "status": "ready", "part": "I", "sections": [{"id": "c4-s1", "title": "Learning objectives"}, {"id": "c4-s2", "title": "Illustrative case"}, {"id": "c4-s3", "title": "1. What a biomarker is"}, {"id": "c4-s4", "title": "2. The Alzheimer biomarker framework"}, {"id": "c4-s5", "title": "3. Structural imaging as a biomarker"}, {"id": "c4-s6", "title": "4. Functional and molecular imaging"}, {"id": "c4-s7", "title": "5. Cerebrospinal fluid biomarkers"}, {"id": "c4-s8", "title": "6. Blood-based biomarkers"}, {"id": "c4-s9", "title": "7. Biomarkers in non-Alzheimer dementias"}, {"id": "c4-s10", "title": "8. Genetic testing"}, {"id": "c4-s11", "title": "9. Putting the biomarkers to work"}, {"id": "c4-s12", "title": "Return to the case"}, {"id": "c4-s13", "title": "Key points"}, {"id": "c4-s14", "title": "References"}]}, {"n": 5, "title": "Geriatric Assessment", "status": "ready", "part": "I", "sections": [{"id": "c5-s1", "title": "Learning objectives"}, {"id": "c5-s2", "title": "Illustrative case"}, {"id": "c5-s3", "title": "1. Principles of geriatric assessment"}, {"id": "c5-s4", "title": "2. Functional status"}, {"id": "c5-s5", "title": "3. Frailty"}, {"id": "c5-s6", "title": "4. Mobility and falls"}, {"id": "c5-s7", "title": "5. Sensory function, nutrition, sleep, mood, and continence"}, {"id": "c5-s8", "title": "6. Medication review and deprescribing"}, {"id": "c5-s9", "title": "7. Cognition and delirium as geriatric syndromes"}, {"id": "c5-s10", "title": "8. Decision-making capacity"}, {"id": "c5-s11", "title": "9. Driving"}, {"id": "c5-s12", "title": "10. Social support and the caregiver"}, {"id": "c5-s13", "title": "11. Care across settings"}, {"id": "c5-s14", "title": "Return to the case"}, {"id": "c5-s15", "title": "Key points"}, {"id": "c5-s16", "title": "References"}]}, {"n": 6, "title": "Assessment of Daily Function and Neuropsychiatric Symptoms", "status": "ready", "part": "I", "sections": [{"id": "c6-s1", "title": "Learning objectives"}, {"id": "c6-s2", "title": "Illustrative case"}, {"id": "c6-s3", "title": "1. The global picture"}, {"id": "c6-s4", "title": "2. The domains of assessment"}, {"id": "c6-s5", "title": "3. Assessment of activities of daily living"}, {"id": "c6-s6", "title": "4. Assessment of neuropsychiatric symptoms"}, {"id": "c6-s7", "title": "5. Needs, falls, and the home"}, {"id": "c6-s8", "title": "6. The functional formulation"}, {"id": "c6-s9", "title": "Return to the case"}, {"id": "c6-s10", "title": "Key points"}, {"id": "c6-s11", "title": "References"}]}, {"n": 7, "title": "Alzheimer Disease and Related Disorders", "status": "ready", "part": "II", "sections": [{"id": "c7-s1", "title": "Learning objectives"}, {"id": "c7-s2", "title": "Illustrative case"}, {"id": "c7-s3", "title": "1. Epidemiology, risk, and pathophysiology"}, {"id": "c7-s4", "title": "2. The clinical continuum"}, {"id": "c7-s5", "title": "3. Atypical Alzheimer disease"}, {"id": "c7-s6", "title": "4. Diagnosis"}, {"id": "c7-s7", "title": "5. Management: the comprehensive care plan"}, {"id": "c7-s8", "title": "6. Anti-amyloid immunotherapy"}, {"id": "c7-s9", "title": "7. Counseling the patient and family"}, {"id": "c7-s10", "title": "Return to the case"}, {"id": "c7-s11", "title": "Key points"}, {"id": "c7-s12", "title": "References"}]}, {"n": 8, "title": "Mild Cognitive Impairment", "status": "ready", "part": "II", "sections": [{"id": "c8-s1", "title": "Learning objectives"}, {"id": "c8-s2", "title": "Illustrative case"}, {"id": "c8-s3", "title": "1. The concept and its epidemiology"}, {"id": "c8-s4", "title": "2. Classification"}, {"id": "c8-s5", "title": "3. Assessment"}, {"id": "c8-s6", "title": "4. Estimating the risk of progression"}, {"id": "c8-s7", "title": "5. Counseling, planning, and reducing harm"}, {"id": "c8-s8", "title": "6. Risk reduction"}, {"id": "c8-s9", "title": "7. Treatment"}, {"id": "c8-s10", "title": "Return to the case"}, {"id": "c8-s11", "title": "Key points"}, {"id": "c8-s12", "title": "References"}]}, {"n": 9, "title": "Memory Systems and Amnestic Disorders", "status": "ready", "part": "II", "sections": [{"id": "c9-s1", "title": "Learning objectives"}, {"id": "c9-s2", "title": "1. What amnesia is and is not"}, {"id": "c9-s3", "title": "2. The memory systems and their anatomy"}, {"id": "c9-s4", "title": "3. Evaluating memory loss: history and bedside strategy"}, {"id": "c9-s5", "title": "4. Acute amnestic syndromes"}, {"id": "c9-s6", "title": "5. Chronic and subacute amnestic disorders"}, {"id": "c9-s7", "title": "6. Functional and psychiatric amnesias"}, {"id": "c9-s8", "title": "7. Management and prognosis"}, {"id": "c9-s9", "title": "Key points"}, {"id": "c9-s10", "title": "References"}]}, {"n": 10, "title": "Parietal Lobe Function and Posterior Cortical Atrophy", "status": "ready", "part": "II", "sections": [{"id": "c10-s1", "title": "Learning objectives"}, {"id": "c10-s2", "title": "Illustrative case"}, {"id": "c10-s3", "title": "1. Anatomy of the parietal lobe"}, {"id": "c10-s4", "title": "2. The dorsal and ventral streams"}, {"id": "c10-s5", "title": "3. Functions of the parietal lobe"}, {"id": "c10-s6", "title": "4. Clinical manifestations of parietal dysfunction"}, {"id": "c10-s7", "title": "5. Examining the parietal lobe"}, {"id": "c10-s8", "title": "6. Posterior cortical atrophy"}, {"id": "c10-s9", "title": "Return to the case"}, {"id": "c10-s10", "title": "Key points"}, {"id": "c10-s11", "title": "References"}]}, {"n": 11, "title": "Language Systems, the Aphasias, and Primary Progressive Aphasia", "status": "ready", "part": "II", "sections": [{"id": "c11-s1", "title": "Learning objectives"}, {"id": "c11-s2", "title": "1. Why language matters to the behavioral neurologist"}, {"id": "c11-s3", "title": "2. Historical foundations and the limits of the classical model"}, {"id": "c11-s4", "title": "3. The structure of language"}, {"id": "c11-s5", "title": "4. Neuroanatomy of the language network"}, {"id": "c11-s6", "title": "5. The language examination"}, {"id": "c11-s7", "title": "6. The classical aphasia syndromes"}, {"id": "c11-s8", "title": "7. Acute aphasia: differential diagnosis"}, {"id": "c11-s9", "title": "8. Primary progressive aphasia"}, {"id": "c11-s10", "title": "9. Recovery and rehabilitation after acute aphasia"}, {"id": "c11-s11", "title": "Key points"}, {"id": "c11-s12", "title": "References"}]}, {"n": 12, "title": "Frontotemporal Dementias", "status": "ready", "part": "II", "sections": [{"id": "c12-s1", "title": "Learning objectives"}, {"id": "c12-s2", "title": "Illustrative case"}, {"id": "c12-s3", "title": "1. Frontotemporal dementia as a spectrum"}, {"id": "c12-s4", "title": "2. Networks, pathology, and genes"}, {"id": "c12-s5", "title": "3. Behavioral variant frontotemporal dementia"}, {"id": "c12-s6", "title": "4. Differential diagnosis"}, {"id": "c12-s7", "title": "5. The language variants and the right temporal variant"}, {"id": "c12-s8", "title": "6. The ALS-FTD spectrum"}, {"id": "c12-s9", "title": "7. Motor overlap: parkinsonism, PSP, and corticobasal syndrome"}, {"id": "c12-s10", "title": "8. Genetics"}, {"id": "c12-s11", "title": "9. The diagnostic approach"}, {"id": "c12-s12", "title": "10. Management"}, {"id": "c12-s13", "title": "Return to the case"}, {"id": "c12-s14", "title": "Key points"}, {"id": "c12-s15", "title": "References"}]}, {"n": 13, "title": "Attention and Executive Systems", "status": "ready", "part": "II", "sections": [{"id": "c13-s1", "title": "Learning objectives"}, {"id": "c13-s2", "title": "Illustrative case"}, {"id": "c13-s3", "title": "1. What the frontal lobes are for"}, {"id": "c13-s4", "title": "2. Attention"}, {"id": "c13-s5", "title": "3. The executive system"}, {"id": "c13-s6", "title": "4. The regional frontal syndromes"}, {"id": "c13-s7", "title": "5. Assessment"}, {"id": "c13-s8", "title": "6. Differential diagnosis of the dysexecutive syndrome"}, {"id": "c13-s9", "title": "7. Management"}, {"id": "c13-s10", "title": "Return to the case"}, {"id": "c13-s11", "title": "Key points"}, {"id": "c13-s12", "title": "References"}]}, {"n": 14, "title": "Delirium and Encephalopathies", "status": "ready", "part": "II", "sections": [{"id": "c14-s1", "title": "Learning objectives"}, {"id": "c14-s2", "title": "1. Definitions and framework"}, {"id": "c14-s3", "title": "2. Epidemiology and consequences"}, {"id": "c14-s4", "title": "3. Pathophysiology"}, {"id": "c14-s5", "title": "4. Recognition and screening"}, {"id": "c14-s6", "title": "5. Differential diagnosis"}, {"id": "c14-s7", "title": "6. The specific encephalopathies"}, {"id": "c14-s8", "title": "7. Diagnostic approach"}, {"id": "c14-s9", "title": "8. Prevention"}, {"id": "c14-s10", "title": "9. Management"}, {"id": "c14-s11", "title": "10. After delirium"}, {"id": "c14-s12", "title": "Illustrative case"}, {"id": "c14-s13", "title": "Key points"}, {"id": "c14-s14", "title": "References"}]}, {"n": 15, "title": "The Rare Tauopathies and the Synucleinopathies", "status": "ready", "part": "II", "sections": [{"id": "c15-s1", "title": "Learning objectives"}, {"id": "c15-s2", "title": "Illustrative cases"}, {"id": "c15-s3", "title": "Part I. The rare tauopathies"}, {"id": "c15-s4", "title": "Part II. The synucleinopathies"}, {"id": "c15-s5", "title": "Return to the cases"}, {"id": "c15-s6", "title": "Key points"}, {"id": "c15-s7", "title": "References"}]}, {"n": 16, "title": "The Basal Ganglia and Cognition", "status": "ready", "part": "II", "sections": [{"id": "c16-s1", "title": "Learning objectives"}, {"id": "c16-s2", "title": "Illustrative case"}, {"id": "c16-s3", "title": "1. The basal ganglia in the design of the motor system"}, {"id": "c16-s4", "title": "2. Anatomy and the classical circuit"}, {"id": "c16-s5", "title": "3. The parallel circuits"}, {"id": "c16-s6", "title": "4. What the basal ganglia do for cognition"}, {"id": "c16-s7", "title": "5. The diseases"}, {"id": "c16-s8", "title": "6. Bedside assessment"}, {"id": "c16-s9", "title": "7. Management principles"}, {"id": "c16-s10", "title": "Return to the case"}, {"id": "c16-s11", "title": "Key points"}, {"id": "c16-s12", "title": "References"}]}, {"n": 17, "title": "Vascular Cognitive Impairment and the Subcortical Dementias", "status": "ready", "part": "II", "sections": [{"id": "c17-s1", "title": "Learning objectives"}, {"id": "c17-s2", "title": "Illustrative case"}, {"id": "c17-s3", "title": "1. Definitions and the VCID spectrum"}, {"id": "c17-s4", "title": "2. Mechanisms of vascular cognitive impairment"}, {"id": "c17-s5", "title": "3. Cerebral small vessel disease"}, {"id": "c17-s6", "title": "4. Cerebral amyloid angiopathy"}, {"id": "c17-s7", "title": "5. Monogenic and inflammatory small vessel diseases"}, {"id": "c17-s8", "title": "6. Diagnosis: examination, imaging, and biomarkers"}, {"id": "c17-s9", "title": "7. The subcortical dementias"}, {"id": "c17-s10", "title": "8. Management"}, {"id": "c17-s11", "title": "Return to the case"}, {"id": "c17-s12", "title": "Key points"}, {"id": "c17-s13", "title": "References"}]}, {"n": 18, "title": "The Classic Focal Neurocognitive Syndromes", "status": "ready", "part": "III", "sections": [{"id": "c18-s1", "title": "Learning objectives"}, {"id": "c18-s2", "title": "1. How focal syndromes are inferred"}, {"id": "c18-s3", "title": "2. The aphasias in brief"}, {"id": "c18-s4", "title": "3. The apraxias"}, {"id": "c18-s5", "title": "4. The agnosias"}, {"id": "c18-s6", "title": "5. Hemispatial neglect"}, {"id": "c18-s7", "title": "6. Balint syndrome, Gerstmann syndrome, and the alexias"}, {"id": "c18-s8", "title": "7. The callosal syndromes"}, {"id": "c18-s9", "title": "8. Temporal-limbic and frontal syndromes"}, {"id": "c18-s10", "title": "9. A bedside map"}, {"id": "c18-s11", "title": "Key points"}, {"id": "c18-s12", "title": "References"}]}, {"n": 19, "title": "Traumatic Brain Injury and Chronic Traumatic Encephalopathy", "status": "ready", "part": "III", "sections": [{"id": "c19-s1", "title": "Learning objectives"}, {"id": "c19-s2", "title": "Illustrative case"}, {"id": "c19-s3", "title": "1. Definition, classification, and mechanisms"}, {"id": "c19-s4", "title": "2. Mild TBI and concussion"}, {"id": "c19-s5", "title": "3. The chronic sequelae of moderate and severe TBI"}, {"id": "c19-s6", "title": "4. TBI as a risk factor for dementia"}, {"id": "c19-s7", "title": "5. Chronic traumatic encephalopathy"}, {"id": "c19-s8", "title": "6. Counseling and prevention"}, {"id": "c19-s9", "title": "Return to the case"}, {"id": "c19-s10", "title": "Key points"}, {"id": "c19-s11", "title": "References"}]}, {"n": 20, "title": "Altered States of Consciousness", "status": "ready", "part": "III", "sections": [{"id": "c20-s1", "title": "Learning objectives"}, {"id": "c20-s2", "title": "Illustrative case"}, {"id": "c20-s3", "title": "1. Consciousness and its anatomy"}, {"id": "c20-s4", "title": "2. Definitions"}, {"id": "c20-s5", "title": "3. Assessment"}, {"id": "c20-s6", "title": "4. Prognosis"}, {"id": "c20-s7", "title": "5. Management"}, {"id": "c20-s8", "title": "6. The behavioral neurologist's role"}, {"id": "c20-s9", "title": "Return to the case"}, {"id": "c20-s10", "title": "Key points"}, {"id": "c20-s11", "title": "References"}]}, {"n": 21, "title": "Rapidly Progressive Dementias and Autoimmune Encephalitis", "status": "ready", "part": "III", "sections": [{"id": "c21-s1", "title": "Learning objectives"}, {"id": "c21-s2", "title": "Illustrative case"}, {"id": "c21-s3", "title": "1. Rapidly progressive dementia as a diagnostic category"}, {"id": "c21-s4", "title": "2. Diagnostic approach"}, {"id": "c21-s5", "title": "3. Prion disease"}, {"id": "c21-s6", "title": "4. Neurodegenerative diseases that present rapidly"}, {"id": "c21-s7", "title": "5. Autoimmune encephalitis"}, {"id": "c21-s8", "title": "6. Fulminant white matter disease"}, {"id": "c21-s9", "title": "7. Infectious, neoplastic, metabolic, and systemic causes"}, {"id": "c21-s10", "title": "8. Management principles"}, {"id": "c21-s11", "title": "Return to the case"}, {"id": "c21-s12", "title": "Key points"}, {"id": "c21-s13", "title": "References"}]}, {"n": 22, "title": "Psychosis, Hallucinations, and Delusions", "status": "ready", "part": "III", "sections": [{"id": "c22-s1", "title": "Learning objectives"}, {"id": "c22-s2", "title": "Illustrative case"}, {"id": "c22-s3", "title": "1. Definitions and phenomenology"}, {"id": "c22-s4", "title": "2. Primary and secondary psychosis"}, {"id": "c22-s5", "title": "3. Psychosis by condition"}, {"id": "c22-s6", "title": "4. Management"}, {"id": "c22-s7", "title": "Return to the case"}, {"id": "c22-s8", "title": "Key points"}, {"id": "c22-s9", "title": "References"}]}, {"n": 23, "title": "Mood Disorders in the Elderly", "status": "ready", "part": "III", "sections": [{"id": "c23-s1", "title": "Learning objectives"}, {"id": "c23-s2", "title": "Illustrative case"}, {"id": "c23-s3", "title": "1. Depression in later life"}, {"id": "c23-s4", "title": "2. Suicide in older adults"}, {"id": "c23-s5", "title": "3. Anxiety disorders in later life"}, {"id": "c23-s6", "title": "4. Bipolar disorder and secondary mania"}, {"id": "c23-s7", "title": "5. Treatment principles"}, {"id": "c23-s8", "title": "Return to the case"}, {"id": "c23-s9", "title": "Key points"}, {"id": "c23-s10", "title": "References"}]}, {"n": 24, "title": "Cognition in General Neurology", "status": "draft", "part": "III", "sections": [{"id": "c24-s1", "title": "Learning objectives"}, {"id": "c24-s2", "title": "Illustrative case"}, {"id": "c24-s3", "title": "1. Principles"}, {"id": "c24-s4", "title": "2. Stroke"}, {"id": "c24-s5", "title": "3. Epilepsy"}, {"id": "c24-s6", "title": "4. The transient amnesias"}, {"id": "c24-s7", "title": "5. Multiple sclerosis"}, {"id": "c24-s8", "title": "6. Headache"}, {"id": "c24-s9", "title": "7. Brain tumors"}, {"id": "c24-s10", "title": "8. Motor neuron disease"}, {"id": "c24-s11", "title": "9. Guidance for the general neurologist"}, {"id": "c24-s12", "title": "Return to the case"}, {"id": "c24-s13", "title": "Key points"}, {"id": "c24-s14", "title": "References"}]}, {"n": 25, "title": "Intellectual Disability and Autism in Adults", "status": "ready", "part": "III", "sections": [{"id": "c25-s1", "title": "Learning objectives"}, {"id": "c25-s2", "title": "Illustrative case"}, {"id": "c25-s3", "title": "1. Social cognition: the framework"}, {"id": "c25-s4", "title": "2. Intellectual disability"}, {"id": "c25-s5", "title": "3. Autism spectrum disorder"}, {"id": "c25-s6", "title": "4. Co-occurring conditions and their management"}, {"id": "c25-s7", "title": "5. Adapting the consultation"}, {"id": "c25-s8", "title": "6. Transition and aging"}, {"id": "c25-s9", "title": "Return to the case"}, {"id": "c25-s10", "title": "Key points"}, {"id": "c25-s11", "title": "References"}]}, {"n": 26, "title": "Therapies and Neuromodulation", "status": "draft", "part": "IV", "sections": [{"id": "c26-s1", "title": "Learning objectives"}, {"id": "c26-s2", "title": "Illustrative case"}, {"id": "c26-s3", "title": "1. Principles of treatment in behavioral neurology"}, {"id": "c26-s4", "title": "2. Pharmacological agents"}, {"id": "c26-s5", "title": "3. Non-pharmacological interventions"}, {"id": "c26-s6", "title": "4. Neuromodulation"}, {"id": "c26-s7", "title": "5. Matching treatment to patient"}, {"id": "c26-s8", "title": "Return to the case"}, {"id": "c26-s9", "title": "Key points"}, {"id": "c26-s10", "title": "References"}]}, {"n": 27, "title": "Neurochemistry of Cognition and Behavior", "status": "ready", "part": "IV", "sections": [{"id": "c27-s1", "title": "Learning objectives"}, {"id": "c27-s2", "title": "Illustrative case"}, {"id": "c27-s3", "title": "1. Principles"}, {"id": "c27-s4", "title": "2. Glutamate"}, {"id": "c27-s5", "title": "3. GABA and glycine"}, {"id": "c27-s6", "title": "4. Acetylcholine"}, {"id": "c27-s7", "title": "5. Dopamine"}, {"id": "c27-s8", "title": "6. Norepinephrine and epinephrine"}, {"id": "c27-s9", "title": "7. Serotonin"}, {"id": "c27-s10", "title": "8. Histamine, orexin, and the other modulators"}, {"id": "c27-s11", "title": "9. The neurochemistry of the syndromes"}, {"id": "c27-s12", "title": "Return to the case"}, {"id": "c27-s13", "title": "Key points"}, {"id": "c27-s14", "title": "References"}]}, {"n": 28, "title": "Approaches to Neuropsychiatric Symptoms", "status": "draft", "part": "IV", "sections": [{"id": "c28-s1", "title": "Learning objectives"}, {"id": "c28-s2", "title": "Illustrative case"}, {"id": "c28-s3", "title": "1. Why a method"}, {"id": "c28-s4", "title": "2. The DICE method"}, {"id": "c28-s5", "title": "3. Symptom-specific management"}, {"id": "c28-s6", "title": "4. Prescribing rules"}, {"id": "c28-s7", "title": "5. The caregiver and the setting"}, {"id": "c28-s8", "title": "Return to the case"}, {"id": "c28-s9", "title": "Key points"}, {"id": "c28-s10", "title": "References"}]}, {"n": 29, "title": "Neuropsychology and Mechanisms of Aging", "status": "draft", "part": "IV", "sections": [{"id": "c29-s1", "title": "Learning objectives"}, {"id": "c29-s2", "title": "Illustrative case"}, {"id": "c29-s3", "title": "1. Cognitive change in normal aging"}, {"id": "c29-s4", "title": "2. Normal and pathological aging"}, {"id": "c29-s5", "title": "3. Theories of cognitive aging"}, {"id": "c29-s6", "title": "4. The aging brain"}, {"id": "c29-s7", "title": "5. Reserve, maintenance, and resilience"}, {"id": "c29-s8", "title": "6. Counseling the older patient"}, {"id": "c29-s9", "title": "Return to the case"}, {"id": "c29-s10", "title": "Key points"}, {"id": "c29-s11", "title": "References"}]}, {"n": 30, "title": "Common Pathways in Neurodegeneration", "status": "ready", "part": "IV", "sections": [{"id": "c30-s1", "title": "Learning objectives"}, {"id": "c30-s2", "title": "1. What neurodegeneration is"}, {"id": "c30-s3", "title": "2. The clinicopathological framework"}, {"id": "c30-s4", "title": "3. The seven common mechanisms"}, {"id": "c30-s5", "title": "4. The mechanisms in the major diseases"}, {"id": "c30-s6", "title": "5. From mechanism to therapy"}, {"id": "c30-s7", "title": "6. Counseling with the framework"}, {"id": "c30-s8", "title": "Key points"}, {"id": "c30-s9", "title": "References"}]}, {"n": 31, "title": "Clinical Trials in Dementia Therapeutics", "status": "draft", "part": "IV", "sections": [{"id": "c31-s1", "title": "Learning objectives"}, {"id": "c31-s2", "title": "Illustrative case"}, {"id": "c31-s3", "title": "1. Why trials"}, {"id": "c31-s4", "title": "2. The phases"}, {"id": "c31-s5", "title": "3. The elements of design"}, {"id": "c31-s6", "title": "4. Outcome measures in dementia trials"}, {"id": "c31-s7", "title": "5. Designs specific to dementia research"}, {"id": "c31-s8", "title": "6. Reading a trial"}, {"id": "c31-s9", "title": "7. The fellow's part in trials"}, {"id": "c31-s10", "title": "Return to the case"}, {"id": "c31-s11", "title": "Key points"}, {"id": "c31-s12", "title": "References"}]}], "parts": {"I": "Foundational Concepts", "II": "Specific Conditions and Syndromes", "III": "Syndromes Across Neurology and Psychiatry", "IV": "Therapeutics and Mechanisms"}, "crosswalk": [{"id": "cw-s1", "title": "5.2.1(a) Introduction to Neurobehavioral Assessment"}, {"id": "cw-s2", "title": "5.2.1(b) Overview of Dementias as Clinicopathological Entities"}, {"id": "cw-s3", "title": "5.2.1(c) Neuropsychological Testing in Cognitive Disorders"}, {"id": "cw-s4", "title": "5.2.1(d) Biomarkers in Behavioral Neurology"}, {"id": "cw-s5", "title": "5.2.1(e) Neuropathology of Neurodegenerative Dementias"}, {"id": "cw-s6", "title": "5.2.1(f) Geriatric Assessment"}, {"id": "cw-s7", "title": "5.2.1(g) Assessment of Daily Function and Neuropsychiatric Symptoms"}, {"id": "cw-s8", "title": "5.2.2(a) Alzheimer's Disease and Related Disorders"}, {"id": "cw-s9", "title": "5.2.2(b) Mild Cognitive Impairment (MCI)"}, {"id": "cw-s10", "title": "5.2.2(c) Memory Systems and Amnestic Disorders"}, {"id": "cw-s11", "title": "5.2.2(d) Parietal Lobe Function and Posterior Cortical Atrophy (PCA)"}, {"id": "cw-s12", "title": "5.2.2(e) Language Systems, Aphasias, and Primary Progressive Aphasia (PPA)"}, {"id": "cw-s13", "title": "5.2.2(f) Frontotemporal Dementias (FTD)"}, {"id": "cw-s14", "title": "5.2.2(g) Attention and Executive Systems"}, {"id": "cw-s15", "title": "5.2.2(h) Delirium and Encephalopathies"}, {"id": "cw-s16", "title": "5.2.2(i) Rare Tauopathies"}, {"id": "cw-s17", "title": "5.2.2(j) Synucleinopathies (LBD, PDD, MSA)"}, {"id": "cw-s18", "title": "5.2.2(k) Basal Ganglia and Cognition"}, {"id": "cw-s19", "title": "5.2.2(l) Vascular Cognitive Impairment and Dementia (VCID)"}, {"id": "cw-s20", "title": "5.2.2(m) Subcortical Dementias"}, {"id": "cw-s21", "title": "5.2.3 Classic Focal Neurocognitive Syndromes"}, {"id": "cw-s22", "title": "5.2.4 Traumatic Brain Injury (TBI) and Chronic Traumatic Encephalopathy (CTE)"}, {"id": "cw-s23", "title": "5.2.5 Altered States of Consciousness"}, {"id": "cw-s24", "title": "5.2.6 Rapidly Progressive Dementias (RPDs) and Autoimmune Encephalitis"}, {"id": "cw-s25", "title": "5.2.7 Psychosis, Hallucinations, and Delusions"}, {"id": "cw-s26", "title": "5.2.8 Mood Disorders in the Elderly"}, {"id": "cw-s27", "title": "5.2.9 Cognition in General Neurology"}, {"id": "cw-s28", "title": "5.2.10 Intellectual Disabilities and Autism"}, {"id": "cw-s29", "title": "5.2.11 Movement Disorders with Behavioral Components"}, {"id": "cw-s30", "title": "5.2.12(a) Therapies and Neuromodulation"}, {"id": "cw-s31", "title": "5.2.12(b) Neurochemistry"}, {"id": "cw-s32", "title": "5.2.12(c) Non-pharmacological and Pharmacological Approaches to NPS"}, {"id": "cw-s33", "title": "5.2.12(d) Neuropsychology and Mechanisms of Aging"}, {"id": "cw-s34", "title": "5.2.12(e) Common Pathways in Neurodegeneration"}, {"id": "cw-s35", "title": "5.2.12(f) Clinical Trials in Dementia Therapeutics"}], "map": [{"id": "map-s1", "title": "How to read this map"}, {"id": "map-s2", "title": "5.2.1 Foundational concepts"}, {"id": "map-s3", "title": "5.2.2 Specific conditions and syndromes"}, {"id": "map-s4", "title": "5.2.3 to 5.2.12"}, {"id": "map-s5", "title": "Lecture uploads of 14 September 2026"}, {"id": "map-s6", "title": "Conventions used in the Batch 1 chapters"}, {"id": "map-s7", "title": "Items noted in the source files for the author's attention"}, {"id": "map-s8", "title": "Consolidation pass (17 September 2026)"}]}</script>
+<script>
+(function () {
+  var SITE = 'Behavioral Neurology';
+  var DATA = JSON.parse(document.getElementById('manifest').textContent);
+  var VIEWS = { home: 'Contents', 'self-test': 'Self-test', objectives: 'Objectives crosswalk', 'curriculum-map': 'Curriculum map', search: 'Search', about: 'About' };
+  var CH = {};
+  DATA.chapters.forEach(function (c) { CH[c.n] = c; });
+  var each = function (list, fn) { Array.prototype.forEach.call(list, fn); };
+  var $ = function (id) { return document.getElementById(id); };
+  var esc = function (s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); };
+  var rail = $('rail'), menu = $('menu'), sitenav = $('sitenav');
+  var chapBody = $('chapter-body'), pager = $('pager');
+  var chapPath = function (n) { return 'ch/' + (n < 10 ? '0' : '') + n + '.html'; };
+
+  // ---------- files of this site, fetched once each
+  var cache = {};
+  function get(path) {
+    if (!cache[path]) {
+      cache[path] = fetch(path).then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        return r.text();
+      }).catch(function (e) { delete cache[path]; throw e; });
+    }
+    return cache[path];
+  }
+
+  // ---------- which section of the site is showing
+  function show(view, keepScroll) {
+    each(document.querySelectorAll('section[data-view]'), function (s) { s.classList.toggle('on', s.dataset.view === view); });
+    document.body.dataset.view = view;
+    each(sitenav.querySelectorAll('a'), function (a) {
+      if (a.dataset.nav === view) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+    });
+    sitenav.classList.remove('open');
+    menu.setAttribute('aria-expanded', 'false');
+    if (view !== 'chapter') document.title = view === 'home' ? SITE : VIEWS[view] + ' | ' + SITE;
+    if (view !== 'chapter' && view !== 'objectives' && view !== 'curriculum-map') { rail.innerHTML = ''; spyIds = []; }
+    if (!keepScroll) window.scrollTo(0, 0);
+  }
+  menu.addEventListener('click', function () {
+    var open = sitenav.classList.toggle('open');
+    menu.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  // ---------- the list of sections beside a chapter, with the one being read marked
+  var spyIds = [];
+  function setRail(title, sections, backHref, backText) {
+    spyIds = sections.map(function (s) { return s.id; });
+    rail.innerHTML = sections.length ? '<nav class="toc" aria-labelledby="toc-h"><h2 class="card-h" id="toc-h">' + esc(title) + '</h2><ol>' +
+      sections.map(function (s) { return '<li><a href="#' + s.id + '">' + esc(s.title) + '</a></li>'; }).join('') +
+      '</ol><p class="all"><a href="' + backHref + '">' + esc(backText) + '</a></p></nav>' : '';
+  }
+  function spy() {
+    if (!spyIds.length) return;
+    var cur = spyIds[0];
+    for (var i = 0; i < spyIds.length; i++) {
+      var el = $(spyIds[i]);
+      if (el && el.getBoundingClientRect().top <= 150) cur = spyIds[i];
+    }
+    each(rail.querySelectorAll('ol a'), function (a) {
+      if (a.getAttribute('href') === '#' + cur) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+  }
+  var ticking = false;
+  window.addEventListener('scroll', function () {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(function () { ticking = false; spy(); });
+  }, { passive: true });
+
+  function failed(box, what, retry) {
+    box.innerHTML = '<p class="status prep">' + esc(what) + ' could not be loaded. Check your connection, then try again.</p><p><button type="button" class="btn">Try again</button></p>';
+    box.querySelector('button').addEventListener('click', retry);
+  }
+
+  // ---------- a chapter
+  var current = 0;
+  function openChapter(n, secId) {
+    var c = CH[n];
+    if (!c) { show('home'); return; }
+    show('chapter', true);
+    document.title = 'Chapter ' + n + '. ' + c.title + ' | ' + SITE;
+    function land() {
+      setRail('In this chapter', c.sections, '#contents', 'All chapters');
+      var target = secId && $(secId);
+      if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
+      spy();
+    }
+    if (current === n && chapBody.querySelector('article')) { land(); return; }
+    current = n;
+    rail.innerHTML = '';
+    pager.innerHTML = '';
+    chapBody.innerHTML = '<p class="loading">Loading Chapter ' + n + '…</p>';
+    window.scrollTo(0, 0);
+    get(chapPath(n)).then(function (html) {
+      if (current !== n) return;
+      var partNo = { I: 1, II: 2, III: 3, IV: 4 }[c.part];
+      chapBody.innerHTML = '<p class="crumb"><a href="#part-' + partNo + '">Part ' + c.part + '. ' + esc(DATA.parts[c.part]) + '</a></p>' + html;
+      var head = chapBody.querySelector('.chap-head');
+      if (head && c.sections.length) {
+        head.insertAdjacentHTML('afterend', '<details class="toc-inline"><summary>In this chapter</summary><ol>' +
+          c.sections.map(function (s) { return '<li><a href="#' + s.id + '">' + esc(s.title) + '</a></li>'; }).join('') + '</ol></details>');
+      }
+      if (c.status !== 'prep') {
+        chapBody.insertAdjacentHTML('beforeend', '<div class="after-chap"><p>Three self-test questions cover this chapter.</p>' +
+          '<a class="btn solid" href="#self-test" data-quiz="' + n + '">Test yourself on Chapter ' + n + '</a></div>');
+      }
+      var prev = CH[n - 1], next = CH[n + 1];
+      pager.innerHTML = (prev ? '<a class="prev" href="#ch-' + prev.n + '"><span>Previous</span>Chapter ' + prev.n + '. ' + esc(prev.title) + '</a>' : '') +
+        (next ? '<a class="next" href="#ch-' + next.n + '"><span>Next</span>Chapter ' + next.n + '. ' + esc(next.title) + '</a>' : '');
+      var h1 = chapBody.querySelector('h1');
+      if (h1) { h1.tabIndex = -1; h1.focus({ preventScroll: true }); }
+      land();
+    }).catch(function () {
+      if (current !== n) return;
+      current = 0;
+      failed(chapBody, 'Chapter ' + n, function () { openChapter(n, secId); });
+    });
+  }
+
+  // ---------- the crosswalk and the curriculum map
+  var docLoaded = {};
+  function openDoc(view, secId) {
+    show(view, true);
+    var box = $(view + '-body');
+    var sections = view === 'objectives' ? DATA.crosswalk : DATA.map;
+    function land() {
+      setRail('On this page', sections, '#contents', 'All chapters');
+      var target = secId && $(secId);
+      if (target) target.scrollIntoView(); else window.scrollTo(0, 0);
+      spy();
+    }
+    if (docLoaded[view]) { land(); return; }
+    box.innerHTML = '<p class="loading">Loading…</p>';
+    window.scrollTo(0, 0);
+    get(view === 'objectives' ? 'extra/crosswalk.html' : 'extra/map.html').then(function (html) {
+      box.innerHTML = html;
+      docLoaded[view] = true;
+      if (document.body.dataset.view === view) land();
+    }).catch(function () {
+      failed(box, VIEWS[view], function () { openDoc(view, secId); });
+    });
+  }
+
+  // ---------- the self-test
+  var QUIZ = null, quizFilter = 'all', answered = {}, order = {};
+  var quizList = $('quiz-list'), quizSel = $('quiz-ch'), quizScore = $('quiz-score');
+  function shuffled() {
+    var a = [0, 1, 2, 3];
+    for (var i = 3; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; }
+    return a;
+  }
+  function mark(li, q, k) {
+    each(li.querySelectorAll('.q-opt'), function (b) {
+      b.disabled = true;
+      var bk = +b.dataset.k;
+      if (bk === q.answer) b.classList.add('right'); else if (bk === k) b.classList.add('wrong');
+    });
+    var fb = li.querySelector('.q-fb');
+    var letter = 'ABCD'.charAt(order[q.i].indexOf(q.answer));
+    fb.innerHTML = '<b>' + (k === q.answer ? 'Correct.' : 'Not quite. The answer is ' + letter + '.') + '</b>' + esc(q.explain);
+    fb.hidden = false;
+  }
+  function score() {
+    var shown = QUIZ.filter(function (q) { return quizFilter === 'all' || String(q.ch) === quizFilter; });
+    var done = shown.filter(function (q) { return q.i in answered; });
+    var right = done.filter(function (q) { return answered[q.i] === q.answer; }).length;
+    quizScore.textContent = done.length ? 'Answered ' + done.length + ' of ' + shown.length + ', ' + right + ' correct' : shown.length + ' questions, none answered yet';
+  }
+  function renderQuiz() {
+    var html = '', last = 0;
+    QUIZ.forEach(function (q) {
+      if (quizFilter !== 'all' && String(q.ch) !== quizFilter) return;
+      if (q.ch !== last) {
+        if (last) html += '</ol>';
+        html += '<h2 class="quiz-ch">Chapter ' + q.ch + '. ' + esc(CH[q.ch].title) + '</h2><ol class="quiz">';
+        last = q.ch;
+      }
+      html += '<li class="q" data-i="' + q.i + '"><p class="q-meta"><a href="#ch-' + q.ch + '">Chapter ' + q.ch + '</a>, learning objective ' + esc(q.lo) + '</p>' +
+        '<p class="q-stem">' + esc(q.stem) + '</p><div class="q-opts" role="group" aria-label="Answer choices">' +
+        order[q.i].map(function (k, pos) {
+          return '<button type="button" class="q-opt" data-k="' + k + '"><span class="q-letter">' + 'ABCD'.charAt(pos) + '</span><span>' + esc(q.options[k]) + '</span></button>';
+        }).join('') + '</div><p class="q-fb" hidden></p></li>';
+    });
+    quizList.innerHTML = html + (last ? '</ol>' : '');
+    each(quizList.querySelectorAll('.q'), function (li) {
+      var q = QUIZ[+li.dataset.i];
+      if (q.i in answered) mark(li, q, answered[q.i]);
+    });
+    score();
+  }
+  function openQuiz() {
+    show('self-test');
+    quizSel.value = quizFilter;
+    if (QUIZ) { renderQuiz(); return; }
+    get('data/questions.json').then(function (text) {
+      QUIZ = JSON.parse(text).items;
+      QUIZ.forEach(function (q, i) { q.i = i; order[i] = shuffled(); });
+      renderQuiz();
+    }).catch(function () {
+      failed(quizList, 'The questions', openQuiz);
+    });
+  }
+  quizList.addEventListener('click', function (e) {
+    var b = e.target.closest ? e.target.closest('.q-opt') : null;
+    if (!b || b.disabled) return;
+    var li = b.closest('.q'), q = QUIZ[+li.dataset.i];
+    answered[q.i] = +b.dataset.k;
+    mark(li, q, answered[q.i]);
+    score();
+  });
+  quizSel.addEventListener('change', function () { quizFilter = quizSel.value; if (QUIZ) renderQuiz(); });
+  $('quiz-reset').addEventListener('click', function () {
+    answered = {};
+    if (QUIZ) { QUIZ.forEach(function (q) { order[q.i] = shuffled(); }); renderQuiz(); }
+  });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest ? e.target.closest('a[data-quiz]') : null;
+    if (!a) return;
+    quizFilter = a.getAttribute('data-quiz');
+    if (location.hash === '#self-test') { e.preventDefault(); openQuiz(); }
+  });
+
+  // ---------- search across every written chapter
+  var corpus = null;
+  var sq = $('sq'), sStatus = $('search-status'), sResults = $('search-results');
+  function loadCorpus() {
+    if (corpus) return Promise.resolve(corpus);
+    var list = DATA.chapters.filter(function (c) { return c.status !== 'prep'; });
+    return Promise.all(list.map(function (c) { return get(chapPath(c.n)); })).then(function (htmls) {
+      corpus = htmls.map(function (h, i) {
+        var t = document.createElement('template');
+        t.innerHTML = h;
+        var secs = [];
+        each(t.content.querySelectorAll('section[id]'), function (s) {
+          var blocks = [];
+          each(s.querySelectorAll('p, li, td, h3, h4, figcaption'), function (b) {
+            var x = b.textContent.replace(/\s+/g, ' ').trim();
+            if (x) blocks.push(x);
+          });
+          secs.push({ id: s.id, title: s.querySelector('h2').textContent, blocks: blocks });
+        });
+        return { n: list[i].n, title: list[i].title, secs: secs };
+      });
+      return corpus;
+    });
+  }
+  function snippet(text, at, len) {
+    var a = Math.max(0, at - 70), b = Math.min(text.length, at + len + 110);
+    return (a > 0 ? '…' : '') + esc(text.slice(a, at)) + '<mark>' + esc(text.slice(at, at + len)) + '</mark>' + esc(text.slice(at + len, b)) + (b < text.length ? '…' : '');
+  }
+  function runSearch() {
+    var query = sq.value.replace(/\s+/g, ' ').trim();
+    sResults.innerHTML = '';
+    if (query.length < 3) { sStatus.textContent = query ? 'Type at least three letters.' : ''; return; }
+    sStatus.textContent = 'Searching every chapter…';
+    loadCorpus().then(function (docs) {
+      var needle = query.toLowerCase(), total = 0, chaptersHit = 0, html = '';
+      docs.forEach(function (d) {
+        var hits = [];
+        d.secs.forEach(function (s) {
+          s.blocks.forEach(function (b) {
+            var low = b.toLowerCase();
+            var at = low.length === b.length ? low.indexOf(needle) : -1;
+            if (at >= 0) hits.push({ sec: s, text: b, at: at });
+          });
+        });
+        if (!hits.length) return;
+        total += hits.length;
+        chaptersHit++;
+        html += '<h2 class="res-ch"><a href="#ch-' + d.n + '">Chapter ' + d.n + '. ' + esc(d.title) + '</a><small>' + hits.length + (hits.length === 1 ? ' match' : ' matches') + '</small></h2><ol class="results">' +
+          hits.slice(0, 8).map(function (h) {
+            return '<li><a href="#' + h.sec.id + '">' + esc(h.sec.title) + '</a><p>' + snippet(h.text, h.at, needle.length) + '</p></li>';
+          }).join('') + (hits.length > 8 ? '<li><p>' + (hits.length - 8) + ' more in this chapter.</p></li>' : '') + '</ol>';
+      });
+      sStatus.textContent = total ? total + (total === 1 ? ' match' : ' matches') + ' in ' + chaptersHit + (chaptersHit === 1 ? ' chapter' : ' chapters') + ' for “' + query + '”' :
+        'Nothing found for “' + query + '”. Check the spelling, or try a shorter word.';
+      sResults.innerHTML = html;
+    }).catch(function () {
+      sStatus.textContent = 'The chapters could not be loaded for searching. Check your connection and search again.';
+    });
+  }
+  $('search-form').addEventListener('submit', function (e) { e.preventDefault(); runSearch(); });
+
+  // ---------- which page the address names
+  function route() {
+    var id = decodeURIComponent(location.hash.slice(1)) || 'home';
+    var m;
+    if ((m = /^ch-(\d+)$/.exec(id))) { openChapter(+m[1]); return; }
+    if ((m = /^c(\d+)-s\d+$/.exec(id))) { openChapter(+m[1], id); return; }
+    if (/^cw-s\d+$/.test(id)) { openDoc('objectives', id); return; }
+    if (/^map-s\d+$/.test(id)) { openDoc('curriculum-map', id); return; }
+    if (id === 'objectives' || id === 'curriculum-map') { openDoc(id); return; }
+    if (id === 'self-test') { openQuiz(); return; }
+    if (VIEWS[id]) { show(id); if (id === 'search') sq.focus(); return; }
+    var el = $(id), sec = el && el.closest('section[data-view]');
+    if (sec) { show(sec.dataset.view, true); el.scrollIntoView(); return; }
+    show('home');
+  }
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
+</body>
+</html>

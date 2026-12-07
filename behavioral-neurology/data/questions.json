@@ -1,0 +1,1309 @@
+{
+"title": "Question Bank",
+"subtitle": "Ninety-three multiple-choice items, three per chapter, each keyed to a chapter learning objective (LO); answers and one-line explanations follow each item",
+"note": "Composed for the author's revision; items are written at the level of the fellowship's in-training examination",
+"items": [
+{
+"ch": 1,
+"n": 1,
+"lo": "1",
+"stem": "A 58-year-old man says that nothing is wrong. His wife, seen alone, describes a year of tactless remarks, a new craving for sweets, and indifference to their grandchildren. His MoCA is 28. The difference between the two accounts:",
+"options": [
+"shows that the wife is overstating the problem",
+"is itself a finding that suggests loss of insight, and the normal score does not close the question",
+"is settled by the normal MoCA",
+"points to a functional cognitive disorder"
+],
+"answer": 1,
+"explain": "When the informant reports more than the patient, insight is reduced; behavioral variant frontotemporal dementia can sit above the cutoff on a screening test."
+},
+{
+"ch": 1,
+"n": 2,
+"lo": "3",
+"stem": "A 78-year-old man in hospital repeats only three digits forward and loses his place reciting the months backward. He recalls none of five words after five minutes. The most accurate conclusion is that:",
+"options": [
+"he has an amnestic syndrome of the storage type",
+"memory cannot be interpreted until attention has been restored",
+"he has Alzheimer disease at the stage of dementia",
+"cued recall should be given now to separate storage from retrieval"
+],
+"answer": 1,
+"explain": "The examination is hierarchical: an inattentive patient fails recall because the words were never registered, so delirium is excluded first."
+},
+{
+"ch": 1,
+"n": 3,
+"lo": "4",
+"stem": "A 66-year-old woman with eight years of schooling, tested in her second language, scores 23 on the MoCA. Her daughter, who sees her daily, reports no change in memory or in daily function. The best reading of the score is that:",
+"options": [
+"she has mild cognitive impairment, since the score is below 26",
+"the score is common in adults of her background and does not by itself show a decline",
+"she has early dementia",
+"the result is invalid and no further thought is needed"
+],
+"answer": 1,
+"explain": "In a population sample two thirds of adults scored below 26; a score is read against education and language, and decline is judged against the person's own baseline."
+},
+{
+"ch": 2,
+"n": 4,
+"lo": "2",
+"stem": "A 72-year-old man has a two-year history of progressive difficulty with word finding and a normal memory for events. Using the two-layer formulation, the first layer of the diagnosis is:",
+"options": [
+"the pathology, since language presentations are usually FTLD",
+"the syndrome and its stage, stated before any pathology is inferred",
+"the biomarker result",
+"the informant's account of function alone"
+],
+"answer": 1,
+"explain": "The first layer names the syndrome and stage; the second attaches a pathology with a stated confidence."
+},
+{
+"ch": 2,
+"n": 5,
+"lo": "4",
+"stem": "Which finding argues most strongly against a single Alzheimer pathology as the sole cause of a patient's dementia at 88?",
+"options": [
+"An amnestic profile",
+"a positive amyloid PET",
+"the age itself, since mixed pathology is the rule after 85",
+"hippocampal atrophy"
+],
+"answer": 2,
+"explain": "Mixed pathology (Alzheimer, vascular, Lewy, LATE) is the rule in the oldest old, so a single cause is the exception."
+},
+{
+"ch": 2,
+"n": 6,
+"lo": "5",
+"stem": "A patient with a dementia syndrome has plasma p-tau217 in the intermediate range. The correct next step is:",
+"options": [
+"treat as Alzheimer disease",
+"exclude Alzheimer disease",
+"confirm with CSF or amyloid PET before assigning the pathology",
+"repeat the plasma test in a year"
+],
+"answer": 2,
+"explain": "Intermediate plasma results are resolved with a confirmatory CSF or PET study."
+},
+{
+"ch": 3,
+"n": 7,
+"lo": "2",
+"stem": "A 76-year-old with 8 years of education scores at the 5th percentile on one memory test in a 24-score battery, with all other scores average. The best interpretation is:",
+"options": [
+"impairment consistent with MCI",
+"a finding expected by chance in a healthy person given the base rate of low scores",
+"invalid effort",
+"depression"
+],
+"answer": 1,
+"explain": "Most healthy older adults produce one or more low scores in a long battery; impairment is a pattern within a domain."
+},
+{
+"ch": 3,
+"n": 8,
+"lo": "4",
+"stem": "A patient fails a stand-alone performance validity test. The report should state that:",
+"options": [
+"the patient is malingering",
+"the patient has no cognitive deficit",
+"the scores cannot be interpreted as a valid measure of ability",
+"the norms were wrong"
+],
+"answer": 2,
+"explain": "Validity failure means the scores are uninterpretable as ability; it does not establish intent or the absence of deficit."
+},
+{
+"ch": 3,
+"n": 9,
+"lo": "5",
+"stem": "Which referral is least likely to change management?",
+"options": [
+"A borderline MoCA in a bilingual patient",
+"a suspected functional cognitive disorder",
+"moderate dementia with a positive amyloid study and a typical history",
+"a baseline before anti-amyloid therapy"
+],
+"answer": 2,
+"explain": "Testing is not indicated when the diagnosis is settled and the result would not change management."
+},
+{
+"ch": 4,
+"n": 10,
+"lo": "1",
+"stem": "In the ATN framework, an A+T+N- profile in a cognitively normal 70-year-old indicates:",
+"options": [
+"Alzheimer dementia",
+"preclinical Alzheimer disease with amyloid and tau pathology and no measured neurodegeneration",
+"a non-Alzheimer pathology",
+"an invalid result"
+],
+"answer": 1,
+"explain": "Amyloid and tau positivity define Alzheimer disease biologically; without symptoms or neurodegeneration it is preclinical."
+},
+{
+"ch": 4,
+"n": 11,
+"lo": "3",
+"stem": "Which biomarker is most specific for identifying alpha-synuclein pathology in life?",
+"options": [
+"Occipital hypometabolism on FDG-PET",
+"the CSF alpha-synuclein seed amplification assay",
+"reduced CSF amyloid-β42",
+"elevated plasma p-tau217"
+],
+"answer": 1,
+"explain": "The seed amplification assay detects alpha-synuclein aggregates with high sensitivity and specificity."
+},
+{
+"ch": 4,
+"n": 12,
+"lo": "5",
+"stem": "The most useful marker of a rapidly progressive neurodegenerative process in the CSF of a patient with suspected prion disease is:",
+"options": [
+"14-3-3 protein alone",
+"the RT-QuIC assay",
+"total tau below 500 pg/mL",
+"oligoclonal bands"
+],
+"answer": 1,
+"explain": "RT-QuIC has high specificity for prion disease; 14-3-3 is sensitive but non-specific."
+},
+{
+"ch": 5,
+"n": 13,
+"lo": "2",
+"stem": "A 79-year-old on warfarin for atrial fibrillation has fallen twice. The best advice about anticoagulation is:",
+"options": [
+"stop it because of fall risk",
+"continue it, because falls rarely outweigh the stroke benefit, and treat the causes of the falls",
+"switch to aspirin",
+"stop it until the falls are investigated"
+],
+"answer": 1,
+"explain": "The classic decision analysis found hundreds of falls a year would be needed to outweigh the benefit; falls are a reason to treat their causes, not to stop anticoagulation."
+},
+{
+"ch": 5,
+"n": 14,
+"lo": "4",
+"stem": "Which statement about decisional capacity is correct?",
+"options": [
+"A MoCA below 20 establishes incapacity",
+"capacity is decision-specific and rests on understanding, appreciation, reasoning, and choice",
+"a diagnosis of dementia removes capacity",
+"capacity is determined by a court in every case"
+],
+"answer": 1,
+"explain": "Capacity is a clinical, decision-specific judgment on the four abilities; competence is the legal determination."
+},
+{
+"ch": 5,
+"n": 15,
+"lo": "5",
+"stem": "According to the AAN practice parameter, a driver with dementia and a CDR of 1 should:",
+"options": [
+"continue with six-monthly review",
+"stop driving",
+"be assessed only if the caregiver is concerned",
+"undergo a MoCA"
+],
+"answer": 1,
+"explain": "A CDR of 1 or more is the level at which drivers should stop; 0.5 warrants reassessment every six months."
+},
+{
+"ch": 6,
+"n": 16,
+"lo": "2",
+"stem": "According to the general rules of ADL assessment, a patient who can dress herself only when someone stands by to prompt is scored as:",
+"options": [
+"independent",
+"not independent, because the need for supervision renders the patient dependent",
+"independent with aids",
+"not assessable"
+],
+"answer": 1,
+"explain": "The need for supervision renders the patient not independent."
+},
+{
+"ch": 6,
+"n": 17,
+"lo": "4",
+"stem": "A patient's informant reports new nocturnal agitation and visual hallucinations over ten days. The first instrument to apply is:",
+"options": [
+"the NPI",
+"the Cornell scale",
+"the 4AT",
+"the Zarit interview"
+],
+"answer": 2,
+"explain": "Every new or worsening neuropsychiatric symptom is screened for delirium first."
+},
+{
+"ch": 6,
+"n": 18,
+"lo": "1",
+"stem": "In the resilience framework, a patient whose function falls after pneumonia and returns to a lower plateau over three months has shown:",
+"options": [
+"resistance",
+"full resilience",
+"a partial recovery indicating consumed reserve",
+"no change"
+],
+"answer": 2,
+"explain": "A recovery that plateaus below the former level indicates that the insult consumed reserve."
+},
+{
+"ch": 7,
+"n": 19,
+"lo": "4",
+"stem": "Under the 2024 criteria, which single result is sufficient to diagnose Alzheimer disease biologically?",
+"options": [
+"Hippocampal atrophy",
+"an accurate plasma p-tau217 above the validated threshold",
+"an APOE ε4/ε4 genotype",
+"temporoparietal hypometabolism"
+],
+"answer": 1,
+"explain": "Core 1 biomarkers (amyloid PET, CSF ratios, accurate plasma p-tau217) define the disease; imaging of neurodegeneration and APOE do not."
+},
+{
+"ch": 7,
+"n": 20,
+"lo": "6",
+"stem": "An APOE ε4 homozygote with MCI due to Alzheimer disease asks about lecanemab. The most accurate statement about ARIA-E risk in CLARITY-AD is:",
+"options": [
+"about 5 percent",
+"about 11 percent",
+"about a third",
+"negligible with surveillance MRI"
+],
+"answer": 2,
+"explain": "ARIA-E occurred in about a third of homozygotes, against about 11 percent of heterozygotes and 5 percent of non-carriers."
+},
+{
+"ch": 7,
+"n": 21,
+"lo": "2",
+"stem": "Which presentation is least consistent with typical amnestic Alzheimer disease?",
+"options": [
+"Rapid forgetting with poor cue benefit",
+"preserved recognition with poor free recall",
+"early anosognosia",
+"category fluency worse than letter fluency"
+],
+"answer": 1,
+"explain": "Preserved recognition with poor free recall is the retrieval profile of frontal-subcortical disease, not the encoding failure of Alzheimer disease."
+},
+{
+"ch": 8,
+"n": 22,
+"lo": "1",
+"stem": "Over one year, the approximate proportions of clinic patients with MCI who progress to dementia and who revert to normal are:",
+"options": [
+"30 percent and 2 percent",
+"10 to 15 percent and about 16 percent",
+"50 percent and none",
+"5 percent and 40 percent"
+],
+"answer": 1,
+"explain": "Annual progression is 10 to 15 percent and reversion about 16 percent, with a third stable at three years."
+},
+{
+"ch": 8,
+"n": 23,
+"lo": "6",
+"stem": "A cholinesterase inhibitor may reasonably be offered, off-label, to a patient with MCI who:",
+"options": [
+"has a positive amyloid study",
+"has depressive symptoms, on the basis of one trial showing delayed progression",
+"is over 80",
+"has vascular risk factors"
+],
+"answer": 1,
+"explain": "The one level 1 finding is delayed progression in MCI with depressive symptoms on donepezil."
+},
+{
+"ch": 8,
+"n": 24,
+"lo": "3",
+"stem": "Under the 2024 Alzheimer criteria, MCI with a positive Core 1 biomarker is:",
+"options": [
+"preclinical disease",
+"clinical stage 3",
+"not classifiable",
+"stage 5"
+],
+"answer": 1,
+"explain": "MCI with confirmed biomarkers is clinical stage 3."
+},
+{
+"ch": 9,
+"n": 25,
+"lo": "2",
+"stem": "A patient with bilateral hippocampal damage after cardiac arrest will most likely show preserved:",
+"options": [
+"delayed free recall of a word list",
+"mirror-drawing skill learning across sessions",
+"recognition of new faces",
+"recall of yesterday's news"
+],
+"answer": 1,
+"explain": "Procedural memory is independent of the medial temporal system and is preserved in amnesia."
+},
+{
+"ch": 9,
+"n": 26,
+"lo": "3",
+"stem": "Confabulation with amnesia after rupture of an anterior communicating artery aneurysm reflects damage to:",
+"options": [
+"the hippocampus",
+"the basal forebrain and its frontal connections",
+"the mammillary bodies alone",
+"the temporal pole"
+],
+"answer": 1,
+"explain": "Basal forebrain and orbitofrontal injury produce amnesia with confabulation."
+},
+{
+"ch": 9,
+"n": 27,
+"lo": "4",
+"stem": "The memory profile of Wernicke-Korsakoff syndrome typically includes:",
+"options": [
+"preserved encoding with impaired retrieval",
+"a temporal gradient of retrograde amnesia sparing remote memories",
+"intact anterograde memory",
+"normal recognition"
+],
+"answer": 1,
+"explain": "Korsakoff amnesia has a temporally graded retrograde component and severe anterograde amnesia."
+},
+{
+"ch": 10,
+"n": 28,
+"lo": "5",
+"stem": "Under the 2017 consensus, a diagnosis of PCA-pure requires:",
+"options": [
+"a positive amyloid study",
+"at least three posterior cognitive features with relative sparing of memory, language, executive function, and behavior and no features of another syndrome",
+"Balint syndrome",
+"a homonymous field defect"
+],
+"answer": 1,
+"explain": "PCA-pure is the clinico-radiological syndrome without the core features of DLB, CBS, or prion disease."
+},
+{
+"ch": 10,
+"n": 29,
+"lo": "2",
+"stem": "The patient D.F. could post a card through a slot she could not perceive the orientation of. This dissociation demonstrates:",
+"options": [
+"intact ventral and impaired dorsal stream",
+"intact dorsal (vision for action) and impaired ventral (vision for perception) stream",
+"neglect",
+"optic ataxia"
+],
+"answer": 1,
+"explain": "Visual form agnosia with preserved visuomotor control is the ventral-dorsal dissociation."
+},
+{
+"ch": 10,
+"n": 30,
+"lo": "4",
+"stem": "Egocentric disorientation (inability to represent object locations relative to oneself) localizes to:",
+"options": [
+"the retrosplenial cortex",
+"the parahippocampal gyrus",
+"the posterior parietal cortex",
+"the lingual gyrus"
+],
+"answer": 2,
+"explain": "Posterior parietal lesions produce egocentric disorientation; retrosplenial lesions produce heading disorientation."
+},
+{
+"ch": 11,
+"n": 31,
+"lo": "2",
+"stem": "A patient speaks fluently with paraphasias, comprehends poorly, and cannot repeat. The syndrome is:",
+"options": [
+"transcortical sensory aphasia",
+"conduction aphasia",
+"Wernicke aphasia",
+"anomic aphasia"
+],
+"answer": 2,
+"explain": "Fluent output, impaired comprehension, and impaired repetition define Wernicke aphasia; transcortical sensory aphasia repeats."
+},
+{
+"ch": 11,
+"n": 32,
+"lo": "4",
+"stem": "The PPA variant most often associated with Alzheimer pathology is:",
+"options": [
+"semantic",
+"nonfluent/agrammatic",
+"logopenic",
+"mixed"
+],
+"answer": 2,
+"explain": "The logopenic variant is usually due to Alzheimer disease; semantic and nonfluent variants are usually FTLD."
+},
+{
+"ch": 11,
+"n": 33,
+"lo": "3",
+"stem": "Surface dyslexia (regularizing irregular words) is the reading signature of:",
+"options": [
+"pure alexia",
+"semantic dementia",
+"deep dyslexia",
+"neglect dyslexia"
+],
+"answer": 1,
+"explain": "Loss of the semantic route produces surface dyslexia in semantic dementia."
+},
+{
+"ch": 12,
+"n": 34,
+"lo": "3",
+"stem": "Probable bvFTD under the 2011 criteria requires possible bvFTD plus:",
+"options": [
+"a positive amyloid study",
+"functional decline and imaging consistent with bvFTD",
+"a gene mutation",
+"psychosis"
+],
+"answer": 1,
+"explain": "Probable bvFTD adds significant functional decline and frontal or anterior temporal imaging findings."
+},
+{
+"ch": 12,
+"n": 35,
+"lo": "5",
+"stem": "Which drug class is first-line for the compulsions and disinhibition of bvFTD?",
+"options": [
+"Cholinesterase inhibitors",
+"SSRIs and trazodone",
+"memantine",
+"antipsychotics"
+],
+"answer": 1,
+"explain": "Serotonergic agents have the best evidence; cholinesterase inhibitors are ineffective and may worsen behavior."
+},
+{
+"ch": 12,
+"n": 36,
+"lo": "4",
+"stem": "A first psychotic episode at 45 with a family history of ALS suggests:",
+"options": [
+"MAPT mutation",
+"C9orf72 expansion",
+"GRN mutation",
+"PSEN1 mutation"
+],
+"answer": 1,
+"explain": "C9orf72 carriers frequently present with psychosis, and the expansion causes both FTD and ALS."
+},
+{
+"ch": 13,
+"n": 37,
+"lo": "5",
+"stem": "A patient with bilateral orbitofrontal damage performs normally on the Wisconsin Card Sorting Test and makes disastrous financial decisions. This dissociation is best explained by:",
+"options": [
+"malingering",
+"the difference between cool and hot executive function",
+"depression",
+"a testing error"
+],
+"answer": 1,
+"explain": "Laboratory (cool) tasks miss the orbitofrontal (hot) deficit that shows in life."
+},
+{
+"ch": 13,
+"n": 38,
+"lo": "2",
+"stem": "The ventral attention network, whose disruption produces neglect, comprises:",
+"options": [
+"the intraparietal sulcus and frontal eye fields bilaterally",
+"the temporoparietal junction and ventral frontal cortex, right-lateralized",
+"the anterior cingulate and insula",
+"the locus coeruleus"
+],
+"answer": 1,
+"explain": "The right-lateralized temporoparietal junction and ventral frontal cortex reorient attention to unexpected stimuli."
+},
+{
+"ch": 13,
+"n": 39,
+"lo": "4",
+"stem": "Performance-based executive tests and informant rating scales correlate weakly because:",
+"options": [
+"rating scales are invalid",
+"they measure optimal performance under structure and typical performance in life respectively",
+"tests are insensitive to any executive deficit",
+"informants exaggerate"
+],
+"answer": 1,
+"explain": "The discordance reflects optimal versus typical performance and is itself informative."
+},
+{
+"ch": 14,
+"n": 40,
+"lo": "2",
+"stem": "The core feature that distinguishes delirium from dementia on examination is:",
+"options": [
+"memory loss",
+"inattention with fluctuation and acute onset",
+"disorientation",
+"hallucinations"
+],
+"answer": 1,
+"explain": "Acute, fluctuating inattention is the defining feature."
+},
+{
+"ch": 14,
+"n": 41,
+"lo": "5",
+"stem": "Which intervention has the best evidence for preventing delirium in hospitalized older patients?",
+"options": [
+"Prophylactic haloperidol",
+"multicomponent non-pharmacological bundles",
+"benzodiazepines at night",
+"cholinesterase inhibitors"
+],
+"answer": 1,
+"explain": "Multicomponent bundles (orientation, mobility, sleep, sensory aids, hydration) reduce incident delirium; drugs do not."
+},
+{
+"ch": 14,
+"n": 42,
+"lo": "4",
+"stem": "A patient with hepatic encephalopathy has a persistently altered state with subtle twitching. The investigation that must not be omitted is:",
+"options": [
+"MRI",
+"EEG for nonconvulsive status epilepticus",
+"ammonia alone",
+"lumbar puncture"
+],
+"answer": 1,
+"explain": "Nonconvulsive status is excluded by EEG in any unexplained persistent alteration of consciousness."
+},
+{
+"ch": 15,
+"n": 43,
+"lo": "4",
+"stem": "Under the 2017 DLB criteria, probable DLB requires:",
+"options": [
+"dementia with one core feature",
+"dementia with two or more core features, or one core feature plus one indicative biomarker",
+"parkinsonism preceding dementia by more than a year",
+"a positive amyloid study"
+],
+"answer": 1,
+"explain": "Two core features, or one with an indicative biomarker, define probable DLB."
+},
+{
+"ch": 15,
+"n": 44,
+"lo": "2",
+"stem": "Probable PSP-Richardson syndrome under the 2017 MDS criteria requires:",
+"options": [
+"axial rigidity alone",
+"vertical supranuclear gaze palsy or slow vertical saccades with repeated unprovoked falls or a tendency to fall on the pull test within three years",
+"levodopa unresponsiveness",
+"midbrain atrophy on MRI"
+],
+"answer": 1,
+"explain": "Ocular motor dysfunction (O1 or O2) with postural instability (P1 or P2) defines probable PSP-RS."
+},
+{
+"ch": 15,
+"n": 45,
+"lo": "3",
+"stem": "Which feature excludes multiple system atrophy under the 2022 criteria?",
+"options": [
+"Stridor",
+"REM sleep behavior disorder",
+"hallucinations not induced by drugs",
+"orthostatic hypotension"
+],
+"answer": 2,
+"explain": "Non-drug-induced hallucinations, early dementia, and downward gaze palsy are exclusion criteria pointing to other diseases."
+},
+{
+"ch": 16,
+"n": 46,
+"lo": "3",
+"stem": "A lesion of the dorsolateral head of the caudate would most likely produce:",
+"options": [
+"chorea",
+"a dysexecutive syndrome with retrieval-type memory failure",
+"apathy and akinetic mutism",
+"disinhibition"
+],
+"answer": 1,
+"explain": "The dorsolateral prefrontal circuit runs through the dorsolateral caudate."
+},
+{
+"ch": 16,
+"n": 47,
+"lo": "5",
+"stem": "The dual syndrome hypothesis of cognitive impairment in Parkinson disease holds that dementia is predicted by:",
+"options": [
+"the dopaminergic frontostriatal deficit",
+"the posterior cortical, cholinergic syndrome of visuospatial and semantic fluency deficits",
+"tremor-dominant phenotype",
+"young onset"
+],
+"answer": 1,
+"explain": "The posterior cortical syndrome predicts dementia; the frontostriatal syndrome fluctuates with medication."
+},
+{
+"ch": 16,
+"n": 48,
+"lo": "6",
+"stem": "A patient on pramipexole develops compulsive gambling. The first step is:",
+"options": [
+"add an antipsychotic",
+"taper and stop the agonist with levodopa compensation",
+"increase levodopa",
+"start naltrexone"
+],
+"answer": 1,
+"explain": "Impulse control disorders are treated by withdrawing the dopamine agonist."
+},
+{
+"ch": 17,
+"n": 49,
+"lo": "2",
+"stem": "The cognitive profile of small vessel disease is characterized by:",
+"options": [
+"encoding failure with poor recognition",
+"slowed processing, retrieval-type memory failure, and executive dysfunction",
+"fluent aphasia",
+"prosopagnosia"
+],
+"answer": 1,
+"explain": "Subcortical disease produces slowing, retrieval failure with intact recognition, and executive deficits."
+},
+{
+"ch": 17,
+"n": 50,
+"lo": "4",
+"stem": "A strategic infarct that produces a sudden amnestic syndrome most often involves:",
+"options": [
+"the occipital lobe",
+"the medial thalamus or medial temporal lobe",
+"the putamen",
+"the cerebellum"
+],
+"answer": 1,
+"explain": "Thalamic and medial temporal infarcts are the strategic lesions for amnesia."
+},
+{
+"ch": 17,
+"n": 51,
+"lo": "5",
+"stem": "The most effective disease-course intervention in post-stroke vascular cognitive impairment is:",
+"options": [
+"memantine",
+"secondary stroke prevention and vascular risk control",
+"cholinesterase inhibitors",
+"cognitive training"
+],
+"answer": 1,
+"explain": "Course modification rests on preventing further vascular injury."
+},
+{
+"ch": 18,
+"n": 52,
+"lo": "3",
+"stem": "A patient cannot pantomime using a hammer to command or imitation but uses a real hammer correctly and knows what it is for. The apraxia is:",
+"options": [
+"limb-kinetic",
+"ideomotor",
+"conceptual",
+"verbal dissociation"
+],
+"answer": 1,
+"explain": "Ideomotor apraxia improves with the real tool and spares knowledge of the action."
+},
+{
+"ch": 18,
+"n": 53,
+"lo": "4",
+"stem": "A patient can copy a drawing of an object and match it to another but cannot name it or show its use, and names it at once by touch. The syndrome is:",
+"options": [
+"apperceptive agnosia",
+"associative agnosia",
+"optic aphasia",
+"anomia"
+],
+"answer": 1,
+"explain": "Intact perception (copying, matching) with failed recognition in one modality is associative agnosia; optic aphasia would allow miming the use."
+},
+{
+"ch": 18,
+"n": 54,
+"lo": "6",
+"stem": "Left tactile anomia, left hemialexia, and left visual anomia after a callosal lesion indicate involvement of:",
+"options": [
+"the genu",
+"the anterior body",
+"the posterior body and splenium",
+"the anterior commissure"
+],
+"answer": 2,
+"explain": "Verbal disconnection follows posterior callosal lesions; motor disconnection follows anterior lesions."
+},
+{
+"ch": 19,
+"n": 55,
+"lo": "1",
+"stem": "The best single prognostic marker of TBI severity among the following is:",
+"options": [
+"the Glasgow Coma Scale total score",
+"the duration of post-traumatic amnesia",
+"the presence of a skull fracture",
+"the mechanism of injury"
+],
+"answer": 1,
+"explain": "Post-traumatic amnesia duration predicts outcome better than the GCS total, which is confounded."
+},
+{
+"ch": 19,
+"n": 56,
+"lo": "5",
+"stem": "The pathognomonic lesion of CTE is:",
+"options": [
+"neurofibrillary tangles in the hippocampus",
+"perivascular hyperphosphorylated tau in neurons at the depths of cortical sulci",
+"amyloid plaques",
+"Lewy bodies in the brainstem"
+],
+"answer": 1,
+"explain": "The NINDS criteria define CTE by the perivascular, sulcal-depth tau lesion."
+},
+{
+"ch": 19,
+"n": 57,
+"lo": "5",
+"stem": "A former football player with cognitive complaints, depression, and sleep apnea is evaluated. Under the 2021 TES criteria, the presence of a condition that fully explains the picture means:",
+"options": [
+"TES is diagnosed with a modifier",
+"TES cannot be assigned until the condition is treated and the picture reassessed",
+"CTE is confirmed",
+"tau PET is required"
+],
+"answer": 1,
+"explain": "A fully explanatory alternative condition precludes the syndrome; treatable causes are treated first."
+},
+{
+"ch": 20,
+"n": 58,
+"lo": "2",
+"stem": "Reliable command following, intelligible verbalization, or intentional communication in a patient with severely impaired consciousness defines:",
+"options": [
+"unresponsive wakefulness syndrome",
+"minimally conscious state plus",
+"minimally conscious state minus",
+"emergence"
+],
+"answer": 1,
+"explain": "MCS-plus is defined by these higher-level behaviors; emergence requires functional communication or object use."
+},
+{
+"ch": 20,
+"n": 59,
+"lo": "3",
+"stem": "The Coma Recovery Scale-Revised should be administered:",
+"options": [
+"once, on admission",
+"at least five times over two weeks with confounders removed",
+"only by a neuropsychologist",
+"after sedation to reduce agitation"
+],
+"answer": 1,
+"explain": "Serial administration with confounders removed is required because behaviors are inconsistent and misdiagnosis is common."
+},
+{
+"ch": 20,
+"n": 60,
+"lo": "5",
+"stem": "The one pharmacological treatment with randomized trial evidence for accelerating recovery in traumatic disorders of consciousness is:",
+"options": [
+"zolpidem",
+"amantadine",
+"methylphenidate",
+"levodopa"
+],
+"answer": 1,
+"explain": "Amantadine 100 to 200 mg twice daily accelerated recovery in a placebo-controlled trial."
+},
+{
+"ch": 21,
+"n": 61,
+"lo": "3",
+"stem": "A young woman presents with psychosis, then seizures, orofacial dyskinesias, and autonomic instability over three weeks. The most likely diagnosis is:",
+"options": [
+"herpes simplex encephalitis",
+"NMDA receptor encephalitis",
+"Creutzfeldt-Jakob disease",
+"schizophrenia"
+],
+"answer": 1,
+"explain": "The sequence and the dyskinesias are characteristic of NMDA receptor encephalitis."
+},
+{
+"ch": 21,
+"n": 62,
+"lo": "4",
+"stem": "The MRI finding most characteristic of sporadic Creutzfeldt-Jakob disease is:",
+"options": [
+"medial temporal T2 hyperintensity",
+"cortical ribboning and basal ganglia diffusion restriction",
+"periventricular white matter lesions",
+"cerebellar atrophy"
+],
+"answer": 1,
+"explain": "Diffusion restriction in cortex and striatum is the signature."
+},
+{
+"ch": 21,
+"n": 63,
+"lo": "5",
+"stem": "In suspected autoimmune encephalitis with a subacute course, treatment should:",
+"options": [
+"await antibody results",
+"begin empirically once infection is excluded and the syndrome is probable",
+"be withheld unless a tumor is found",
+"consist of antipsychotics only"
+],
+"answer": 1,
+"explain": "Empirical immunotherapy is started on a probable clinical diagnosis after infection is excluded, because delay worsens outcome."
+},
+{
+"ch": 22,
+"n": 64,
+"lo": "2",
+"stem": "A first psychotic episode at 68 in a person without psychiatric history should be regarded as:",
+"options": [
+"late-onset schizophrenia until proven otherwise",
+"secondary to a neurological or medical cause until proven otherwise",
+"a mood disorder",
+"untreatable"
+],
+"answer": 1,
+"explain": "New psychosis after 50 is secondary until proven otherwise."
+},
+{
+"ch": 22,
+"n": 65,
+"lo": "5",
+"stem": "In Parkinson disease psychosis, the antipsychotic with no dopamine receptor blockade is:",
+"options": [
+"quetiapine",
+"clozapine",
+"pimavanserin",
+"aripiprazole"
+],
+"answer": 2,
+"explain": "Pimavanserin is a 5-HT2A inverse agonist without D2 blockade."
+},
+{
+"ch": 22,
+"n": 66,
+"lo": "5",
+"stem": "The approximate absolute increase in mortality with antipsychotics in dementia over ten to twelve weeks in randomized trials is:",
+"options": [
+"10 percent",
+"about 1 percent",
+"none",
+"25 percent"
+],
+"answer": 1,
+"explain": "The relative increase is about 1.6- to 1.7-fold, an absolute increase of about 1 percent."
+},
+{
+"ch": 23,
+"n": 67,
+"lo": "2",
+"stem": "The depression-executive dysfunction syndrome of late life is characterized by:",
+"options": [
+"early onset and guilt",
+"late onset, executive dysfunction, apathy, white matter disease, and a slower antidepressant response",
+"psychotic features",
+"rapid response to SSRIs"
+],
+"answer": 1,
+"explain": "Vascular depression presents with this profile and responds better to problem-solving therapy."
+},
+{
+"ch": 23,
+"n": 68,
+"lo": "5",
+"stem": "The group with the highest suicide rate in most populations is:",
+"options": [
+"adolescent girls",
+"middle-aged women",
+"men over 75",
+"young men"
+],
+"answer": 2,
+"explain": "Older men have the highest rates and the most lethal attempts."
+},
+{
+"ch": 23,
+"n": 69,
+"lo": "4",
+"stem": "Mania beginning at 66 in a patient with no prior episodes should prompt:",
+"options": [
+"lithium immediately",
+"a neurological evaluation for secondary mania (right hemisphere lesion, FTD, drugs, thyroid disease)",
+"an antidepressant",
+"psychotherapy alone"
+],
+"answer": 1,
+"explain": "Late-onset mania is secondary until proven otherwise."
+},
+{
+"ch": 24,
+"n": 70,
+"lo": "3",
+"stem": "A 41-year-old woman with relapsing-remitting multiple sclerosis and a stable MRI says that she can no longer keep pace at work. Her MoCA is 28. The most useful next test is:",
+"options": [
+"the MMSE",
+"the oral Symbol Digit Modalities Test",
+"amyloid PET",
+"none, since the MoCA is normal"
+],
+"answer": 1,
+"explain": "Multiple sclerosis mainly slows processing speed and learning; the Symbol Digit Modalities Test is the recommended baseline and yearly screen, and general screens have no timed test."
+},
+{
+"ch": 24,
+"n": 71,
+"lo": "4",
+"stem": "A 63-year-old man has had eight attacks in a year, each of 30 to 45 minutes, in which he asks the same questions repeatedly and later remembers little. Most occur on waking. He says that memories of past holidays have faded. A routine EEG is normal. The best next step is:",
+"options": [
+"diagnose transient global amnesia and reassure him",
+"obtain an EEG with sleep and consider a low dose of an antiseizure drug",
+"start antiplatelet treatment for transient ischemic attacks",
+"refer him for psychiatric assessment"
+],
+"answer": 1,
+"explain": "Brief, recurrent amnesia on waking with loss of autobiographical memory is transient epileptic amnesia; attacks stopped in 44 of 47 treated patients in the largest series."
+},
+{
+"ch": 24,
+"n": 72,
+"lo": "5",
+"stem": "A patient with several brain metastases is to have whole-brain radiotherapy. Which measure has randomized trial evidence for lowering its cognitive cost?",
+"options": [
+"donepezil started six months afterward",
+"memantine during and after treatment, with sparing of the hippocampi",
+"a higher dose of dexamethasone",
+"prophylactic levetiracetam"
+],
+"answer": 1,
+"explain": "Memantine lengthened the time to cognitive decline (hazard ratio 0.78) and hippocampal avoidance added to it (hazard ratio 0.74); donepezil did not improve the overall cognitive score."
+},
+{
+"ch": 25,
+"n": 73,
+"lo": "4",
+"stem": "A 45-year-old man with Down syndrome develops apathy, loss of adaptive skills, and new myoclonic seizures. The most likely diagnosis is:",
+"options": [
+"depression",
+"Alzheimer disease of Down syndrome",
+"hypothyroidism",
+"autism"
+],
+"answer": 1,
+"explain": "Late-onset myoclonic epilepsy with functional decline heralds Alzheimer disease in Down syndrome; the mimics are excluded."
+},
+{
+"ch": 25,
+"n": 74,
+"lo": "4",
+"stem": "An autistic adult develops mutism, posturing, and reduced eating over weeks after a stressor. The correct first step is:",
+"options": [
+"an antipsychotic",
+"a Bush-Francis assessment and lorazepam challenge for catatonia",
+"reassurance",
+"an SSRI"
+],
+"answer": 1,
+"explain": "Catatonia is common in autism and is worsened by antipsychotics."
+},
+{
+"ch": 25,
+"n": 75,
+"lo": "1",
+"stem": "In the perceive-interpret-respond sequence of social cognition, the faux pas test assesses primarily:",
+"options": [
+"emotion recognition",
+"animacy perception",
+"theory of mind and social judgment",
+"self-efficacy"
+],
+"answer": 2,
+"explain": "Recognizing a social mistake requires inferring others' mental states and judging appropriateness."
+},
+{
+"ch": 26,
+"n": 76,
+"lo": "3",
+"stem": "The most effective treatment for severe, psychotic, or food-refusing depression in an older patient with Parkinson disease is:",
+"options": [
+"a third SSRI",
+"electroconvulsive therapy",
+"transcranial direct current stimulation",
+"deep brain stimulation"
+],
+"answer": 1,
+"explain": "ECT is the most effective treatment for severe depression and is safe in Parkinson disease."
+},
+{
+"ch": 26,
+"n": 77,
+"lo": "3",
+"stem": "Subthalamic deep brain stimulation for Parkinson disease is contraindicated in:",
+"options": [
+"tremor-dominant disease",
+"dementia",
+"age over 60",
+"dyskinesia"
+],
+"answer": 1,
+"explain": "Dementia is an absolute contraindication; cognition and mood are assessed before surgery."
+},
+{
+"ch": 26,
+"n": 78,
+"lo": "2",
+"stem": "Cognitive stimulation therapy for mild to moderate dementia produces an effect on cognition that is:",
+"options": [
+"negligible",
+"comparable to that of cholinesterase inhibitors",
+"larger than that of anti-amyloid antibodies",
+"confined to trained tasks"
+],
+"answer": 1,
+"explain": "Cochrane review effect sizes are comparable to those of cholinesterase inhibitors."
+},
+{
+"ch": 27,
+"n": 79,
+"lo": "1",
+"stem": "Which receptor is coupled to Gq and raises inositol trisphosphate and calcium?",
+"options": [
+"M2 muscarinic",
+"D2",
+"M1 muscarinic",
+"GABA-B"
+],
+"answer": 2,
+"explain": "M1, M3, and M5 couple to Gq; M2, M4, D2, and GABA-B couple to Gi."
+},
+{
+"ch": 27,
+"n": 80,
+"lo": "3",
+"stem": "The NMDA receptor requires, in addition to glutamate binding:",
+"options": [
+"GABA",
+"a co-agonist (glycine or D-serine) and depolarization to expel magnesium",
+"dopamine",
+"acetylcholine"
+],
+"answer": 1,
+"explain": "Coincidence detection requires the co-agonist and relief of the voltage-dependent magnesium block."
+},
+{
+"ch": 27,
+"n": 81,
+"lo": "4",
+"stem": "A patient with dementia with Lewy bodies becomes rigid and stuporous after one dose of haloperidol. The mechanism is:",
+"options": [
+"serotonin syndrome",
+"D2 blockade in a denervated, cholinergically depleted system (neuroleptic sensitivity)",
+"anticholinergic toxicity",
+"hyponatremia"
+],
+"answer": 1,
+"explain": "Tight D2 antagonism in Lewy body disease precipitates severe sensitivity reactions."
+},
+{
+"ch": 28,
+"n": 82,
+"lo": "1",
+"stem": "In the DICE method, the step that most often reveals the cause of agitation is:",
+"options": [
+"create",
+"evaluate",
+"describe, in behavioral terms with the caregiver",
+"prescribe"
+],
+"answer": 2,
+"explain": "A precise behavioral description with its antecedents and consequences often contains the cause."
+},
+{
+"ch": 28,
+"n": 83,
+"lo": "3",
+"stem": "The drug with randomized evidence for agitation in Alzheimer disease that is not an antipsychotic is:",
+"options": [
+"valproate",
+"citalopram",
+"lorazepam",
+"haloperidol"
+],
+"answer": 1,
+"explain": "CitAD showed benefit at 30 mg, with QT effects prompting lower doses in older patients; valproate is ineffective and harmful."
+},
+{
+"ch": 28,
+"n": 84,
+"lo": "4",
+"stem": "After an antipsychotic has controlled dangerous agitation for three to four months, the recommended course is:",
+"options": [
+"continue indefinitely",
+"attempt a taper, because most patients do not relapse",
+"switch to valproate",
+"double the dose"
+],
+"answer": 1,
+"explain": "DART-AD and guidelines support taper attempts after stability."
+},
+{
+"ch": 29,
+"n": 85,
+"lo": "1",
+"stem": "Which ability is typically maintained or improved into the seventies?",
+"options": [
+"Processing speed",
+"free recall",
+"vocabulary and semantic knowledge",
+"divided attention"
+],
+"answer": 2,
+"explain": "Crystallized abilities are maintained; speed, free recall, and divided attention decline."
+},
+{
+"ch": 29,
+"n": 86,
+"lo": "3",
+"stem": "The theory holding that reduced attentional resources impair self-initiated processing while environmentally supported tasks are preserved is:",
+"options": [
+"processing speed theory",
+"Craik's resource and environmental support account",
+"dedifferentiation",
+"the frontal aging hypothesis"
+],
+"answer": 1,
+"explain": "The resource account predicts preserved recognition and cued recall with impaired free recall."
+},
+{
+"ch": 29,
+"n": 87,
+"lo": "5",
+"stem": "A highly educated patient with MCI scores in the average range on testing. The concept that explains why this may represent significant decline is:",
+"options": [
+"brain maintenance",
+"cognitive reserve",
+"dedifferentiation",
+"practice effect"
+],
+"answer": 1,
+"explain": "Reserve allows normal-range scores despite decline from a high baseline and steepens later decline."
+},
+{
+"ch": 30,
+"n": 88,
+"lo": "3",
+"stem": "In the sporadic neurodegenerative diseases, the primary failure is best described as:",
+"options": [
+"overproduction of a misfolding protein",
+"reduced capacity to handle and clear misfolded protein",
+"infection",
+"demyelination"
+],
+"answer": 1,
+"explain": "Sporadic disease is a disease of disposal; genetic disease is a disease of supply."
+},
+{
+"ch": 30,
+"n": 89,
+"lo": "4",
+"stem": "The genetic evidence that amyloid initiates and tau executes in Alzheimer disease is:",
+"options": [
+"MAPT mutations cause Alzheimer disease",
+"genes of amyloid physiology cause Alzheimer disease and genes of tau metabolism do not",
+"APOE encodes tau",
+"tau is absent in Alzheimer disease"
+],
+"answer": 1,
+"explain": "APP and presenilin mutations cause the disease; MAPT mutations cause FTD, not Alzheimer disease."
+},
+{
+"ch": 30,
+"n": 90,
+"lo": "5",
+"stem": "The first approved therapy to reduce production of a specific neurodegenerative protein at its mRNA is:",
+"options": [
+"lecanemab",
+"tofersen for SOD1 ALS",
+"memantine",
+"riluzole"
+],
+"answer": 1,
+"explain": "Tofersen is an antisense oligonucleotide against SOD1."
+},
+{
+"ch": 31,
+"n": 91,
+"lo": "4",
+"stem": "A phase 3 trial fails its primary endpoint but reports benefit in a subgroup not prespecified. The correct reading is:",
+"options": [
+"the drug works in that subgroup",
+"the finding is hypothesis-generating and requires a confirmatory trial",
+"the trial should be reanalyzed",
+"accelerated approval is warranted"
+],
+"answer": 1,
+"explain": "Unplanned subgroup findings are the commonest source of false hope in the field."
+},
+{
+"ch": 31,
+"n": 92,
+"lo": "2",
+"stem": "The primary endpoint of CLARITY-AD was:",
+"options": [
+"the ADAS-Cog14",
+"the CDR sum of boxes",
+"the iADRS",
+"amyloid PET Centiloids"
+],
+"answer": 1,
+"explain": "The CDR-SB difference was 0.45 points (27 percent) at 18 months."
+},
+{
+"ch": 31,
+"n": 93,
+"lo": "3",
+"stem": "Which design is intended to distinguish a symptomatic from a disease-modifying effect?",
+"options": [
+"A crossover trial",
+"a delayed-start design",
+"a single-arm open-label study",
+"a case-control study"
+],
+"answer": 1,
+"explain": "If the delayed-start group fails to catch up, the effect was disease-modifying rather than symptomatic."
+}
+]
+}

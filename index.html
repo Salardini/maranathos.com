@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arash Salardini</title>
+<meta name="description" content="Two sites on dementia and behavioral neurology: The Dementia Page for patients and caregivers, and Behavioral Neurology for fellows, residents and clinicians.">
+<link rel="canonical" href="https://maranathos.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&amp;family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&amp;display=swap">
+<style>
+:root{
+  /* Arash Salardini: the overall site. One page, two doors: The Dementia Page in its indigo, Behavioral Neurology in its green.
+     Same type as both sites: a bookish serif (Literata) for names, a face drawn for low-vision readers (Atkinson Hyperlegible Next) for text. */
+  --ink:#1A1F2B; --ink-2:#4A5163; --paper:#FFFFFF; --mist:#F3F4F7; --line:#DADDE5;
+  --indigo:#18223F; --green:#1E4428; --yolk:#F5B82E;
+  --display:"Literata",Georgia,"Times New Roman",serif;
+  --body:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,"Segoe UI",sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{font-size:112.5%;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1rem/1.6 var(--body);font-optical-sizing:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+a:focus-visible{outline:.2rem solid var(--yolk);outline-offset:.2rem;border-radius:.3rem}
+h1,h2{margin:0;font-family:var(--display);font-weight:500;letter-spacing:-.015em;text-wrap:balance}
+p{margin:0}
+.wrap{max-width:74rem;margin:0 auto;padding-inline:1.5rem}
+.skip{position:absolute;left:-999rem}
+.skip:focus{left:1rem;top:1rem;z-index:30;background:#fff;padding:.5rem .8rem}
+.top{padding-block:clamp(2.6rem,6vw,4.6rem) clamp(2rem,4vw,3rem)}
+h1{font-size:clamp(2.7rem,1.5rem + 4.6vw,4.6rem);line-height:1.03;letter-spacing:-.022em}
+.intro{font-size:1.25rem;line-height:1.5;max-width:36rem;margin-top:1.2rem}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem;padding-block-end:3.4rem}
+.door{display:flex;flex-direction:column;min-height:25rem;padding:1.8rem 2rem 2rem;border-radius:.6rem;color:#fff;text-decoration:none;transition:transform .2s ease}
+.door:hover{transform:translateY(-.25rem)}
+.door.dementia{background:var(--indigo)}
+.door.bn{background:var(--green)}
+.door-art{display:block;height:4.4rem;margin-bottom:2.2rem}
+.door-art svg{display:block;height:100%;width:auto;max-width:100%}
+.door-for{font-weight:700;font-size:.9rem;color:#D6DCEC;margin-bottom:.5rem}
+.door.bn .door-for{color:#D2E6D5}
+.door h2{font-size:clamp(1.9rem,1.3rem + 2vw,2.7rem);line-height:1.08;margin-bottom:.9rem}
+.door-about{font-size:1.02rem;line-height:1.55;color:#E7EAF3;max-width:30rem;margin-bottom:1.8rem}
+.door.bn .door-about{color:#E4EEE6}
+.door-go{margin-top:auto;align-self:flex-start;font-weight:700;font-size:.95rem;line-height:1.2;padding:.62rem 1.05rem;border:.09rem solid #fff;border-radius:.4rem}
+.door:hover .door-go{background:#fff;color:var(--ink)}
+.note{background:var(--mist);padding-block:2.4rem 2.6rem}
+.note h2{font:700 1rem/1.3 var(--body);letter-spacing:0;margin-bottom:.5rem}
+.note p{max-width:46rem;color:var(--ink-2)}
+.note p + p{margin-top:.7rem}
+footer{background:var(--ink);color:#fff;padding-block:1.6rem}
+footer p{font:600 1.15rem/1.3 var(--display)}
+@media (max-width:46rem){
+  .wrap{padding-inline:1.15rem}
+  .doors{grid-template-columns:minmax(0,1fr)}
+  .door{min-height:0;padding:1.5rem 1.4rem 1.6rem}
+  .door-art{margin-bottom:1.6rem}
+}
+@media print{.door{color:#000;background:#fff!important;border:1px solid #000}.door-for,.door-about{color:#000!important}.door-go{border-color:#000}}
+</style>
+</head>
+<body>
+<a class="skip" href="#sites">Skip to the two sites</a>
+<main>
+<div class="wrap top">
+  <h1>Arash Salardini</h1>
+  <p class="intro">Two sites on dementia and behavioral neurology. One is written for patients and caregivers, the other for fellows, residents and clinicians.</p>
+</div>
+<div class="wrap doors" id="sites">
+  <a class="door dementia" href="dementia/">
+    <span class="door-art"><svg viewBox="0 0 240 86" aria-hidden="true" focusable="false"><circle cx="9.0" cy="9" r="6.9" fill="#8FA8F0" opacity="1.0"/><circle cx="9.0" cy="26" r="6.9" fill="#8FA8F0" opacity="1.0"/><circle cx="9.0" cy="43" r="6.9" fill="#8FA8F0" opacity="1.0"/><circle cx="9.0" cy="60" r="6.9" fill="#8FA8F0" opacity="1.0"/><circle cx="9.0" cy="77" r="6.9" fill="#8FA8F0" opacity="1.0"/><circle cx="26.1" cy="9" r="6.37" fill="#8FA8F0" opacity="0.97"/><circle cx="26.1" cy="26" r="6.37" fill="#8FA8F0" opacity="0.97"/><circle cx="26.1" cy="43" r="6.37" fill="#8FA8F0" opacity="0.97"/><circle cx="26.1" cy="60" r="6.37" fill="#8FA8F0" opacity="0.97"/><circle cx="26.1" cy="77" r="6.37" fill="#8FA8F0" opacity="0.97"/><circle cx="43.2" cy="9" r="5.84" fill="#8FA8F0" opacity="0.93"/><circle cx="43.2" cy="43" r="5.84" fill="#8FA8F0" opacity="0.93"/><circle cx="43.2" cy="60" r="5.84" fill="#8FA8F0" opacity="0.93"/><circle cx="43.2" cy="77" r="5.84" fill="#8FA8F0" opacity="0.93"/><circle cx="60.3" cy="9" r="5.33" fill="#8FA8F0" opacity="0.9"/><circle cx="60.3" cy="26" r="5.33" fill="#8FA8F0" opacity="0.9"/><circle cx="60.3" cy="43" r="5.33" fill="#8FA8F0" opacity="0.9"/><circle cx="60.3" cy="60" r="5.33" fill="#8FA8F0" opacity="0.9"/><circle cx="60.3" cy="77" r="5.33" fill="#8FA8F0" opacity="0.9"/><circle cx="77.4" cy="9" r="4.84" fill="#8FA8F0" opacity="0.86"/><circle cx="77.4" cy="26" r="4.84" fill="#8FA8F0" opacity="0.86"/><circle cx="77.4" cy="60" r="4.84" fill="#8FA8F0" opacity="0.86"/><circle cx="94.5" cy="9" r="4.35" fill="#8FA8F0" opacity="0.83"/><circle cx="94.5" cy="26" r="4.35" fill="#8FA8F0" opacity="0.83"/><circle cx="94.5" cy="43" r="4.35" fill="#8FA8F0" opacity="0.83"/><circle cx="94.5" cy="60" r="4.35" fill="#8FA8F0" opacity="0.83"/><circle cx="94.5" cy="77" r="4.35" fill="#8FA8F0" opacity="0.83"/><circle cx="111.6" cy="9" r="3.88" fill="#8FA8F0" opacity="0.79"/><circle cx="111.6" cy="26" r="3.88" fill="#8FA8F0" opacity="0.79"/><circle cx="111.6" cy="77" r="3.88" fill="#8FA8F0" opacity="0.79"/><circle cx="128.7" cy="9" r="3.43" fill="#8FA8F0" opacity="0.76"/><circle cx="128.7" cy="26" r="3.43" fill="#8FA8F0" opacity="0.76"/><circle cx="128.7" cy="43" r="3.43" fill="#8FA8F0" opacity="0.76"/><circle cx="145.8" cy="43" r="3.0" fill="#8FA8F0" opacity="0.72"/><circle cx="145.8" cy="77" r="3.0" fill="#8FA8F0" opacity="0.72"/><circle cx="162.9" cy="26" r="2.58" fill="#8FA8F0" opacity="0.69"/><circle cx="180.0" cy="43" r="2.2" fill="#8FA8F0" opacity="0.65"/><circle cx="214.2" cy="43" r="1.53" fill="#8FA8F0" opacity="0.58"/><circle cx="231.3" cy="26" r="1.3" fill="#8FA8F0" opacity="0.55"/><circle cx="231.3" cy="43" r="1.3" fill="#8FA8F0" opacity="0.55"/></svg></span>
+    <span class="door-for">For patients and caregivers</span>
+    <h2>The Dementia Page</h2>
+    <span class="door-about">Dementia in plain language: a running feed of research news, a full guide to anti-amyloid treatment, and pages on diagnosis and behavioral changes.</span>
+    <span class="door-go">Go to The Dementia Page</span>
+  </a>
+  <a class="door bn" href="behavioral-neurology/">
+    <span class="door-art"><svg viewBox="0 0 228 70" aria-hidden="true" focusable="false"><g stroke="#7FB58A" stroke-width="1.3" opacity=".8"><path d="M22 22L44 12"/><path d="M22 22L54 38"/><path d="M22 22L30 52"/><path d="M22 22L10 42"/><path d="M44 12L54 38"/><path d="M54 38L30 52"/><path d="M30 52L10 42"/><path d="M104 30L128 16"/><path d="M104 30L142 42"/><path d="M104 30L118 58"/><path d="M104 30L96 54"/><path d="M128 16L142 42"/><path d="M142 42L118 58"/><path d="M118 58L96 54"/><path d="M190 18L216 30"/><path d="M190 18L184 48"/><path d="M216 30L208 56"/><path d="M208 56L184 48"/><path d="M190 18L208 56"/><path d="M54 38L96 54"/><path d="M142 42L184 48"/></g><circle cx="22" cy="22" r="5.2" fill="#A9D6B1"/><circle cx="44" cy="12" r="3.8" fill="#A9D6B1"/><circle cx="54" cy="38" r="3.8" fill="#A9D6B1"/><circle cx="30" cy="52" r="3.8" fill="#A9D6B1"/><circle cx="10" cy="42" r="3.8" fill="#A9D6B1"/><circle cx="104" cy="30" r="5.2" fill="#F5B82E"/><circle cx="128" cy="16" r="3.8" fill="#A9D6B1"/><circle cx="142" cy="42" r="3.8" fill="#A9D6B1"/><circle cx="118" cy="58" r="3.8" fill="#A9D6B1"/><circle cx="96" cy="54" r="3.8" fill="#A9D6B1"/><circle cx="190" cy="18" r="5.2" fill="#A9D6B1"/><circle cx="216" cy="30" r="3.8" fill="#A9D6B1"/><circle cx="208" cy="56" r="3.8" fill="#A9D6B1"/><circle cx="184" cy="48" r="3.8" fill="#A9D6B1"/></svg></span>
+    <span class="door-for">For fellows, residents and clinicians</span>
+    <h2>Behavioral Neurology</h2>
+    <span class="door-about">The core curriculum of the Behavioral Neurology and Neuropsychiatry Fellowship: 31 chapters in four parts, with a self-test of 93 questions, an objectives crosswalk and a curriculum map.</span>
+    <span class="door-go">Go to Behavioral Neurology</span>
+  </a>
+</div>
+<div class="note">
+  <div class="wrap">
+    <h2>For education only</h2>
+    <p>Neither site is medical advice, and neither is a substitute for your own doctor or for clinical judgment. Both may be out of date or contain errors, and reading them does not create a doctor-patient relationship.</p>
+    <p>The views are the authors’ own. They are not the opinion of the University of Texas or of any other employer or institution. Each site carries its full disclaimer.</p>
+  </div>
+</div>
+</main>
+<footer><div class="wrap"><p>Arash Salardini</p></div></footer>
+</body>
+</html>

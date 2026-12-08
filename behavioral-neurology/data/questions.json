@@ -205,13 +205,13 @@
 "lo": "5",
 "stem": "According to the AAN practice parameter, a driver with dementia and a CDR of 1 should:",
 "options": [
-"continue with six-monthly review",
-"stop driving",
+"stop at once, because a CDR of 1 is a fixed cutoff",
+"be advised to strongly consider stopping driving",
 "be assessed only if the caregiver is concerned",
-"undergo a MoCA"
+"be cleared to drive if the MoCA is normal"
 ],
 "answer": 1,
-"explain": "A CDR of 1 or more is the level at which drivers should stop; 0.5 warrants reassessment every six months."
+"explain": "The 2010 AAN update uses the CDR to mark risk, not as a cutoff. At a CDR of 1 the risk is substantially higher and the patient should strongly consider stopping, yet many such drivers pass a road test, so the advice is individual. Anyone who goes on driving is reassessed every six months, and a normal MoCA clears no one."
 },
 {
 "ch": 6,

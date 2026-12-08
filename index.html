@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Arash Salardini</title>
-<meta name="description" content="Two sites on dementia and behavioral neurology: The Dementia Page for patients and caregivers, and Behavioral Neurology for fellows, residents and clinicians.">
+<meta name="description" content="Three sites on dementia and behavioral neurology: The Dementia Page for patients and caregivers, and Behavioral Neurology and Lectures for fellows, residents and clinicians.">
 <link rel="canonical" href="https://maranathos.com/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:ital,wght@0,400..700;1,400..700&amp;family=Literata:ital,opsz,wght@0,7..72,400..700;1,7..72,400..700&amp;display=swap">
 <style>
 :root{
-  /* Arash Salardini: the overall site. One page, two doors: The Dementia Page in its indigo, Behavioral Neurology in its green.
-     Same type as both sites: a bookish serif (Literata) for names, a face drawn for low-vision readers (Atkinson Hyperlegible Next) for text. */
+  /* Arash Salardini: the overall site. One page, three doors: The Dementia Page in its indigo, Behavioral Neurology in its green, Lectures in its claret.
+     Same type as all three sites: a bookish serif (Literata) for names, a face drawn for low-vision readers (Atkinson Hyperlegible Next) for text. */
   --ink:#1A1F2B; --ink-2:#4A5163; --paper:#FFFFFF; --mist:#F3F4F7; --line:#DADDE5;
-  --indigo:#18223F; --green:#1E4428; --yolk:#F5B82E;
+  --indigo:#18223F; --green:#1E4428; --claret:#4E1A27; --yolk:#F5B82E;
   --display:"Literata",Georgia,"Times New Roman",serif;
   --body:"Atkinson Hyperlegible Next","Atkinson Hyperlegible",Verdana,"Segoe UI",sans-serif;
   color-scheme:light;
@@ -32,18 +32,21 @@ p{margin:0}
 .top{padding-block:clamp(2.6rem,6vw,4.6rem) clamp(2rem,4vw,3rem)}
 h1{font-size:clamp(2.7rem,1.5rem + 4.6vw,4.6rem);line-height:1.03;letter-spacing:-.022em}
 .intro{font-size:1.25rem;line-height:1.5;max-width:36rem;margin-top:1.2rem}
-.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.6rem;padding-block-end:3.4rem}
-.door{display:flex;flex-direction:column;min-height:25rem;padding:1.8rem 2rem 2rem;border-radius:.6rem;color:#fff;text-decoration:none;transition:transform .2s ease}
+.doors{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.4rem;padding-block-end:3.4rem}
+.door{display:flex;flex-direction:column;min-height:26rem;padding:1.7rem 1.7rem 1.9rem;border-radius:.6rem;color:#fff;text-decoration:none;transition:transform .2s ease}
 .door:hover{transform:translateY(-.25rem)}
 .door.dementia{background:var(--indigo)}
 .door.bn{background:var(--green)}
+.door.lectures{background:var(--claret)}
 .door-art{display:block;height:4.4rem;margin-bottom:2.2rem}
 .door-art svg{display:block;height:100%;width:auto;max-width:100%}
 .door-for{font-weight:700;font-size:.9rem;color:#D6DCEC;margin-bottom:.5rem}
 .door.bn .door-for{color:#D2E6D5}
-.door h2{font-size:clamp(1.9rem,1.3rem + 2vw,2.7rem);line-height:1.08;margin-bottom:.9rem}
+.door.lectures .door-for{color:#EDD3D8}
+.door h2{font-size:clamp(1.8rem,1.15rem + 1.5vw,2.3rem);line-height:1.08;margin-bottom:.9rem}
 .door-about{font-size:1.02rem;line-height:1.55;color:#E7EAF3;max-width:30rem;margin-bottom:1.8rem}
 .door.bn .door-about{color:#E4EEE6}
+.door.lectures .door-about{color:#F4E8EA}
 .door-go{margin-top:auto;align-self:flex-start;font-weight:700;font-size:.95rem;line-height:1.2;padding:.62rem 1.05rem;border:.09rem solid #fff;border-radius:.4rem}
 .door:hover .door-go{background:#fff;color:var(--ink)}
 .note{background:var(--mist);padding-block:2.4rem 2.6rem}
@@ -52,21 +55,24 @@ h1{font-size:clamp(2.7rem,1.5rem + 4.6vw,4.6rem);line-height:1.03;letter-spacing
 .note p + p{margin-top:.7rem}
 footer{background:var(--ink);color:#fff;padding-block:1.6rem}
 footer p{font:600 1.15rem/1.3 var(--display)}
+@media (max-width:62rem){
+  .doors{grid-template-columns:minmax(0,1fr)}
+  .door{min-height:0}
+  .door-art{margin-bottom:1.6rem}
+}
 @media (max-width:46rem){
   .wrap{padding-inline:1.15rem}
-  .doors{grid-template-columns:minmax(0,1fr)}
-  .door{min-height:0;padding:1.5rem 1.4rem 1.6rem}
-  .door-art{margin-bottom:1.6rem}
+  .door{padding:1.5rem 1.4rem 1.6rem}
 }
 @media print{.door{color:#000;background:#fff!important;border:1px solid #000}.door-for,.door-about{color:#000!important}.door-go{border-color:#000}}
 </style>
 </head>
 <body>
-<a class="skip" href="#sites">Skip to the two sites</a>
+<a class="skip" href="#sites">Skip to the three sites</a>
 <main>
 <div class="wrap top">
   <h1>Arash Salardini</h1>
-  <p class="intro">Two sites on dementia and behavioral neurology. One is written for patients and caregivers, the other for fellows, residents and clinicians.</p>
+  <p class="intro">Three sites on dementia and behavioral neurology. One is written for patients and caregivers. The other two, a set of chapters and a set of lectures, are for fellows, residents and clinicians.</p>
 </div>
 <div class="wrap doors" id="sites">
   <a class="door dementia" href="dementia/">
@@ -83,11 +89,18 @@ footer p{font:600 1.15rem/1.3 var(--display)}
     <span class="door-about">The core curriculum of the Behavioral Neurology and Neuropsychiatry Fellowship: 31 chapters in four parts, with a self-test of 93 questions, an objectives crosswalk and a curriculum map.</span>
     <span class="door-go">Go to Behavioral Neurology</span>
   </a>
+  <a class="door lectures" href="lectures/">
+    <span class="door-art"><svg viewBox="0 0 240 86" aria-hidden="true" focusable="false"><rect x="3.0" y="18.9" width="4.4" height="48.1" rx="2.2" fill="#E6A3AF" opacity="1.0"/><rect x="11.0" y="11.0" width="4.4" height="64.1" rx="2.2" fill="#E6A3AF" opacity="0.99"/><rect x="19.0" y="19.1" width="4.4" height="47.9" rx="2.2" fill="#E6A3AF" opacity="0.98"/><rect x="27.0" y="35.5" width="4.4" height="15.0" rx="2.2" fill="#E6A3AF" opacity="0.96"/><rect x="35.0" y="30.8" width="4.4" height="24.5" rx="2.2" fill="#E6A3AF" opacity="0.95"/><rect x="43.0" y="33.2" width="4.4" height="19.6" rx="2.2" fill="#E6A3AF" opacity="0.94"/><rect x="51.0" y="27.9" width="4.4" height="30.1" rx="2.2" fill="#E6A3AF" opacity="0.93"/><rect x="59.0" y="33.2" width="4.4" height="19.5" rx="2.2" fill="#E6A3AF" opacity="0.92"/><rect x="67.0" y="16.1" width="4.4" height="53.8" rx="2.2" fill="#E6A3AF" opacity="0.9"/><rect x="75.0" y="9.8" width="4.4" height="66.4" rx="2.2" fill="#F5B82E" opacity="1"/><rect x="83.0" y="20.4" width="4.4" height="45.3" rx="2.2" fill="#E6A3AF" opacity="0.88"/><rect x="91.0" y="26.2" width="4.4" height="33.6" rx="2.2" fill="#E6A3AF" opacity="0.87"/><rect x="99.0" y="13.2" width="4.4" height="59.5" rx="2.2" fill="#E6A3AF" opacity="0.86"/><rect x="107.0" y="17.1" width="4.4" height="51.8" rx="2.2" fill="#E6A3AF" opacity="0.84"/><rect x="115.0" y="30.7" width="4.4" height="24.6" rx="2.2" fill="#E6A3AF" opacity="0.83"/><rect x="123.0" y="33.4" width="4.4" height="19.3" rx="2.2" fill="#E6A3AF" opacity="0.82"/><rect x="131.0" y="31.6" width="4.4" height="22.9" rx="2.2" fill="#E6A3AF" opacity="0.81"/><rect x="139.0" y="24.8" width="4.4" height="36.5" rx="2.2" fill="#E6A3AF" opacity="0.8"/><rect x="147.0" y="32.1" width="4.4" height="21.8" rx="2.2" fill="#E6A3AF" opacity="0.78"/><rect x="155.0" y="19.9" width="4.4" height="46.2" rx="2.2" fill="#E6A3AF" opacity="0.77"/><rect x="163.0" y="9.0" width="4.4" height="68.0" rx="2.2" fill="#E6A3AF" opacity="0.76"/><rect x="171.0" y="14.4" width="4.4" height="57.1" rx="2.2" fill="#E6A3AF" opacity="0.75"/><rect x="179.0" y="36.2" width="4.4" height="13.5" rx="2.2" fill="#E6A3AF" opacity="0.74"/><rect x="187.0" y="17.2" width="4.4" height="51.6" rx="2.2" fill="#E6A3AF" opacity="0.72"/><rect x="195.0" y="16.8" width="4.4" height="52.4" rx="2.2" fill="#E6A3AF" opacity="0.71"/><rect x="203.0" y="27.9" width="4.4" height="30.2" rx="2.2" fill="#E6A3AF" opacity="0.7"/><rect x="211.0" y="35.6" width="4.4" height="14.7" rx="2.2" fill="#E6A3AF" opacity="0.69"/><rect x="219.0" y="30.6" width="4.4" height="24.7" rx="2.2" fill="#E6A3AF" opacity="0.68"/><rect x="227.0" y="22.2" width="4.4" height="41.6" rx="2.2" fill="#E6A3AF" opacity="0.66"/><rect x="235.0" y="25.8" width="4.4" height="34.5" rx="2.2" fill="#E6A3AF" opacity="0.65"/></svg></span>
+    <span class="door-for">For fellows, residents and clinicians</span>
+    <h2>Lectures</h2>
+    <span class="door-about">Thirty-one narrated lectures that follow the chapters of the core curriculum: about half an hour each, with every slide, what is said over it, and a question for the fellow.</span>
+    <span class="door-go">Go to Lectures</span>
+  </a>
 </div>
 <div class="note">
   <div class="wrap">
     <h2>For education only</h2>
-    <p>Neither site is medical advice, and neither is a substitute for your own doctor or for clinical judgment. Both may be out of date or contain errors, and reading them does not create a doctor-patient relationship.</p>
+    <p>None of these sites is medical advice, and none is a substitute for your own doctor or for clinical judgment. All may be out of date or contain errors, and reading or watching them does not create a doctor-patient relationship.</p>
     <p>The views are the authors’ own. They are not the opinion of the University of Texas or of any other employer or institution. Each site carries its full disclaimer.</p>
   </div>
 </div>
